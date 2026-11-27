@@ -49,6 +49,16 @@
     }
   ],
   "paper_sharing": [
+    {
+      "year": 2026,
+      "date": "Nov 27",
+      "presenter": "Zhengyi Wang",
+      "title": "BFM-Zero: A Promptable Behavioral Foundation Model for Humanoid Control Using Unsupervised Reinforcement Learning",
+      "slides": "assets/lab/paper-sharing/bfm-zero-wang-zhengyi.pptx",
+      "slides_format": "PPTX",
+      "slides_preview": "assets/lab/paper-sharing/bfm-zero-wang-zhengyi.pdf",
+      "paper_url": "https://arxiv.org/abs/2511.04131"
+    },
       {
       "year": 2026,
       "date": "Nov 13",
