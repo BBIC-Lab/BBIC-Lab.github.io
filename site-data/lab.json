@@ -19,6 +19,12 @@
     "source_url": "https://www.fengshows.com/video/14ddc23a-3da1-4588-87b2-84bfd05ef2bc"
   },
   "news": [
+      {
+      "date": "Dec 2026",
+      "text": "MOST-OPSD: Dual-Level Speech-Prior Distillation for High-Performance Language BCIs” by Yao Jia, Xianhan Tan, Xiaoke Yang, Binli Luo, Yueming Wang, and Yu Qi was accepted at **ICLR 2027**! ",
+      "link": "https://openreview.net/forum?id=8OuDiCC4lw",
+      "link_label": "Openreview"
+    },
     {
       "date": "Nov 2026",
       "text": "Yu Qi’s project, “Neural Encoding Mechanisms of Handwriting and a Brain–Computer Interface System for Chinese Character Handwriting,” was selected as one of **Zhejiang University’s 2025 Top 10 Academic Advances by Young Scholars**.",
