@@ -57,6 +57,16 @@
   "paper_sharing": [
     {
       "year": 2026,
+      "date": "Dec 18",
+      "presenter": "Lei Wang",
+      "title": "Accurate predictions on small data with a tabular foundation model",
+      "slides": "assets/lab/paper-sharing/tabpfn-wang-lei.pptx",
+      "slides_format": "PPTX",
+      "slides_preview": "assets/lab/paper-sharing/tabpfn-wang-lei.pdf",
+      "paper_url": "https://doi.org/10.1038/s41586-024-08328-6"
+    },
+    {
+      "year": 2026,
       "date": "Nov 27",
       "presenter": "Zhengyi Wang",
       "title": "BFM-Zero: A Promptable Behavioral Foundation Model for Humanoid Control Using Unsupervised Reinforcement Learning",
