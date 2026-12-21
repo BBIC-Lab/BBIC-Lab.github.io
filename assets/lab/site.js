@@ -24,6 +24,20 @@ if (toggle && navigation) {
   });
 }
 
+for (const button of document.querySelectorAll(".event-more")) {
+  const summary = button.closest(".event-summary");
+  const body = document.getElementById(button.getAttribute("aria-controls"));
+  button.hidden = false;
+  button.addEventListener("click", () => {
+    const expanded = body.hidden;
+    body.hidden = !expanded;
+    for (const item of summary.querySelectorAll("[data-collapsed]")) item.hidden = expanded;
+    for (const item of summary.querySelectorAll("[data-expanded]")) item.hidden = !expanded;
+    button.setAttribute("aria-expanded", String(expanded));
+    button.textContent = expanded ? "Collapse" : "Expand";
+  });
+}
+
 const filters = document.querySelector("[data-publication-filters]");
 if (filters) {
   const search = document.getElementById("publication-search");

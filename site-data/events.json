@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "neurips-2026",
+    "title": "Yao Jia presents at NeurIPS 2026",
+    "start_date": "2026-12-06",
+    "dates": "December 6–12, 2026",
+    "location": "Sydney, Australia",
+    "teaser": "Yao Jia presented our lab’s work on language brain–computer interfaces (BCIs) at the 40th Conference on Neural Information Processing Systems.",
+    "summary": "On December 10, Yao Jia presented our lab’s work on language brain–computer interfaces (BCIs) at the 40th Conference on Neural Information Processing Systems.",
+    "intro": "The project brings together researchers from Zhejiang University and Central South University to turn brain signals into text as a person attempts to speak or write by hand.",
+    "cover": "assets/lab/events/neurips-2026/poster-s2013.jpg",
+    "cover_alt": "Yao Jia next to the language BCI poster at board S2013 in Sydney.",
+    "caption": "Yao Jia at poster S2013 during the evening session at the International Convention Centre Sydney."
+  },
+  {
+    "slug": "sjtu-winter-school-2026",
+    "title": "Xiaoke Yang attends SJTU’s 16th Computational Neuroscience Winter School",
+    "list_title": "Xiaoke Yang attends SJTU’s winter school",
+    "start_date": "2026-12-11",
+    "dates": "December 11–15, 2026",
+    "location": "Shanghai, China",
+    "teaser": "At the 16th Computational Neuroscience Winter School, Xiaoke Yang explored how researchers model single neurons and whole-brain networks.",
+    "summary": "Xiaoke Yang, a first-year PhD student in our lab, attended the 16th Computational Neuroscience Winter School on the Minhang Campus of Shanghai Jiao Tong University (SJTU).",
+    "intro": "Over five days, eight lectures and two hands-on tutorials covered methods for modeling single neurons, neural circuits and whole-brain networks.",
+    "cover": "assets/lab/events/sjtu-winter-school-2026/winter-school-minhang.jpg",
+    "cover_alt": "Winter school participants outside the Institute of Natural Sciences on the Minhang Campus of Shanghai Jiao Tong University.",
+    "caption": "Students and instructors gather outside the Institute of Natural Sciences on SJTU’s Minhang Campus."
+  }
+]

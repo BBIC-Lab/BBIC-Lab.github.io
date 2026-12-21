@@ -11,6 +11,7 @@ from urllib.parse import urlencode
 
 ROOT = Path(__file__).resolve().parents[1]
 LAB = json.loads((ROOT / "site-data/lab.json").read_text(encoding="utf-8"))
+EVENTS = json.loads((ROOT / "site-data/events.json").read_text(encoding="utf-8"))
 PUBLICATIONS = json.loads((ROOT / "site-data/publications.json").read_text(encoding="utf-8"))
 STUDENTS = json.loads((ROOT / "site-data/students.json").read_text(encoding="utf-8"))
 NAVIGATION = [("Home", ""), ("Events", "events"), ("Team", "team"), ("Publications", "publications"), ("Paper Reading", "paper-reading"), ("Contact us", "opportunities")]
@@ -18,6 +19,8 @@ BUILD_YEAR = date.today().year
 VERSION_SOURCES = (
     "scripts/build_site.py",
     "site-data/lab.json",
+    "site-data/events.json",
+    *(f"site-data/events/{event['slug']}.html" for event in EVENTS),
     "site-data/publications.json",
     "site-data/students.json",
     "assets/lab/lab.css",
@@ -47,8 +50,7 @@ def page_url(path, prefix):
     return f'{prefix}{path + "/" if path else ""}?v={SITE_VERSION}'
 
 
-def page(title, active, content, description):
-    prefix = "./" if active == "" else "../"
+def page(title, active, content, description, prefix):
     page_styles = ''
     if active == "team":
         page_styles = f'''  <link rel="stylesheet" href="{prefix}assets/lab/vendor/fontawesome/css/all.min.css">
@@ -353,11 +355,67 @@ def publications():
     </section>'''
 
 
+def event_meta(event, *, collapsible=False):
+    attrs = " data-expanded hidden" if collapsible else ""
+    full = f'<time datetime="{e(event["start_date"])}"{attrs}>{e(event["dates"])}</time>'
+    return f'<p class="event-meta">{full}<span>{e(event["location"])}</span></p>'
+
+
+def event_body(event, prefix):
+    body = (ROOT / "site-data/events" / f"{event['slug']}.html").read_text(encoding="utf-8")
+    return body.rstrip().replace('../../assets/', f'{prefix}assets/')
+
+
 def events():
-    return '''    <section class="page-copy events-page" aria-labelledby="events-title">
+    entries = []
+    # Sort months newest first, preserving the order in events.json within each month.
+    previous_month = None
+    for event in sorted(EVENTS, key=lambda item: item["start_date"][:7], reverse=True):
+        month = date.fromisoformat(event["start_date"]).replace(day=1)
+        if month != previous_month:
+            entries.append(f'      <h2 class="event-month"><time datetime="{month:%Y-%m}">{month:%B %Y}</time></h2>')
+            previous_month = month
+        url = page_url("events/" + event["slug"], "../")
+        slug = e(event["slug"])
+        entries.append(f'''      <article class="event-entry" aria-labelledby="{slug}">
+        <div class="event-summary">
+          <figure>
+            <a href="{url}"><img src="{asset_url(event['cover'], '../')}" alt="{e(event['cover_alt'])}"></a>
+            <figcaption data-expanded hidden>{e(event['caption'])}</figcaption>
+          </figure>
+          <div>
+            {event_meta(event, collapsible=True)}
+            <h3 class="event-title" id="{slug}"><a href="{url}">{e(event.get('list_title', event['title']))}</a></h3>
+            <p data-collapsed>{e(event.get('teaser', event['summary']))}</p>
+            <p data-expanded hidden>{e(event['summary'])} {e(event['intro'])}</p>
+            <button type="button" class="event-more" aria-expanded="false" aria-controls="{slug}-body" hidden>Expand</button>
+          </div>
+        </div>
+        <div class="event-article" id="{slug}-body" hidden>
+{event_body(event, '../')}
+        </div>
+      </article>''')
+    entries_html = "\n".join(entries)
+    return f'''    <section class="events-page" aria-labelledby="events-title">
       <h1 id="events-title">Events</h1>
-      <p>Lab events and activities will be announced here.</p>
+{entries_html}
     </section>'''
+
+
+def event_article(event):
+    return f'''    <article class="event-article">
+      <a class="event-back" href="{page_url('events', '../../')}"><span aria-hidden="true">←</span> All events</a>
+      <header>
+        <h1>{e(event['title'])}</h1>
+        {event_meta(event)}
+      </header>
+      <p>{e(event['summary'])} {e(event['intro'])}</p>
+      <figure>
+        <img src="{asset_url(event['cover'], '../../')}" alt="{e(event['cover_alt'])}">
+        <figcaption>{e(event['caption'])}</figcaption>
+      </figure>
+{event_body(event, '../../')}
+    </article>'''
 
 
 def opportunities():
@@ -383,6 +441,8 @@ def main():
     pages = [
         ("index.html", "Home", "", home(), "BBIC Lab: brain-computer interfaces, neural decoding, and brain-inspired intelligence."),
         ("events/index.html", "Events", "events", events(), "Events and activities at BBIC Lab."),
+        *((f"events/{event['slug']}/index.html", event["title"], "events", event_article(event), event["summary"])
+          for event in EVENTS),
         ("team/index.html", "Team", "team", team(), "Faculty and students at BBIC Lab."),
         ("publications/index.html", "Publications", "publications", publications(), "Research publications by Yu Qi and collaborators, grouped by year from 2021 onward."),
         ("paper-reading/index.html", "Paper Reading", "paper-reading", paper_reading(), "Paper-reading sessions and presentation materials at BBIC Lab."),
@@ -391,7 +451,8 @@ def main():
     for path, title, active, content, description in pages:
         destination = ROOT / path
         destination.parent.mkdir(parents=True, exist_ok=True)
-        destination.write_text(page(title, active, content, description), encoding="utf-8")
+        prefix = "../" * len(Path(path).parent.parts) or "./"
+        destination.write_text(page(title, active, content, description, prefix), encoding="utf-8")
         print(f"Built {path}")
 
 

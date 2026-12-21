@@ -15,9 +15,11 @@ from urllib.parse import unquote, urlsplit
 
 
 ROOT = Path(__file__).resolve().parents[1]
+EVENTS = json.loads((ROOT / "site-data/events.json").read_text(encoding="utf-8"))
 PAGES = (
     "index.html",
     "events/index.html",
+    *(f"events/{event['slug']}/index.html" for event in EVENTS),
     "team/index.html",
     "publications/index.html",
     "paper-reading/index.html",
