@@ -3,15 +3,15 @@
   "google_scholar_profile": "https://scholar.google.com/citations?user=LJ9ClwoAAAAJ&hl=en",
   "google_scholar_completeness_verified": false,
   "original_personal_site_records_preserved": 28,
-  "additional_records": 25,
-  "total_records": 53,
+  "additional_records": 40,
+  "total_records": 68,
   "year_counts": {
-    "2026": 4,
+    "2026": 13,
     "2025": 17,
     "2024": 12,
-    "2023": 5,
+    "2023": 10,
     "2022": 10,
-    "2021": 5
+    "2021": 6
   },
   "retained_year_differences": [
     {
@@ -44,8 +44,11 @@
     "Original thumbnail paths are retained in the data; the Yale-style page uses a text bibliography.",
     "The 2025 Brain-in-the-loop preprint is represented by its 2026 Nature Communications publication; original metadata and preprint link remain attached.",
     "Other original publication years are retained where early-online and DBLP issue dates differ.",
-    "Additional records are verified against DBLP and publisher sources; complete Scholar coverage remains unverified because the profile was inaccessible.",
-    "Exact normalized-title duplicates are represented by the existing record or the published version."
+    "The Google Scholar profile was unreachable during the December 2026 update. Records were checked using ORCID, OpenAlex publication metadata, affiliations, coauthors and the NeurIPS program. Full Scholar coverage is unverified.",
+    "Exact normalized-title duplicates are represented by the existing record or the published version.",
+    "NeuSort is listed under its journal publication with the original arXiv preprint retained. The 2026 Springer book chapter is categorized separately."
   ],
-  "verified_on": "2026-11-09"
+  "verified_on": "2026-12-22",
+  "orcid_profile": "https://orcid.org/0000-0002-9789-8907",
+  "google_scholar_profile_zh": "https://scholar.google.com/citations?user=LJ9ClwoAAAAJ&hl=zh-CN&oi=ao"
 }

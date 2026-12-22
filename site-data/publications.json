@@ -1,40 +1,175 @@
 [
   {
-    "title": "Surrogate deep neural networks reveal hierarchical handwriting encoding in the human motor cortex",
-    "authors": "J Chen, T Xu, X Xiong, X Yang, Y Wang, Y Qi",
-    "conference": "Cell Reports 45 (1), 2026",
+    "title": "Content-related motor cortical representation during attempted handwriting",
+    "authors": "Xinzhu Xiong, Xiaodi Wu, Xiaomeng Yang, Yueming Wang, Yu Qi",
+    "conference": "Cell Reports 45 (12), 118324, 2026",
     "links": {
-      "paper": "https://linkinghub.elsevier.com/retrieve/pii/S2211124725016092"
+      "paper": "https://doi.org/10.1016/j.celrep.2026.118324"
+    },
+    "year": 2026,
+    "type": "journal",
+    "sources": [
+      "https://openalex.org/W7239385809",
+      "https://pubmed.ncbi.nlm.nih.gov/43077290/",
+      "https://orcid.org/0000-0002-9789-8907"
+    ]
+  },
+  {
+    "title": "Brain-writing-BERT for generalizable handwriting brain-computer interface",
+    "authors": "Xiaomeng Yang, Jie Qin, Xinzhu Xiong, Junming Zhu, Jianmin Zhang, Yueming Wang, Yu Qi",
+    "conference": "Communications Biology, 2026",
+    "links": {
+      "paper": "https://doi.org/10.1038/s42003-026-11194-9"
+    },
+    "year": 2026,
+    "type": "journal",
+    "sources": [
+      "https://openalex.org/W7225307447",
+      "https://orcid.org/0000-0002-9789-8907"
+    ]
+  },
+  {
+    "title": "Learning neural state transitions with a graph-augmented state-space model for high-performance neural decoding",
+    "authors": "Jie Yu, Lei Wang, Xiaomeng Yang, Xinzhu Xiong, Yueming Wang, Yu Qi",
+    "conference": "Neurocomputing 711, 135526",
+    "links": {
+      "paper": "https://doi.org/10.1016/j.neucom.2026.135526"
+    },
+    "year": 2026,
+    "type": "journal",
+    "sources": [
+      "https://openalex.org/W7224116443"
+    ]
+  },
+  {
+    "title": "Improving Neural Decoding Performance for Language BCIs by Explicitly Modeling Context-Induced Noise",
+    "authors": "Yao Jia, Xianhan Tan, Binli Luo, Yueming Wang, Yu Qi",
+    "conference": "NeurIPS 2026",
+    "links": {
+      "paper": "https://openreview.net/forum?id=uBEKcgOVRy",
+      "NeurIPS": "https://neurips.cc/virtual/2026/loc/sydney/poster/148927"
+    },
+    "year": 2026,
+    "type": "conference",
+    "sources": [
+      "https://neurips.cc/virtual/2026/loc/sydney/poster/148927"
+    ]
+  },
+  {
+    "title": "High-performance handwriting brain–computer interfaces",
+    "authors": "Yu Qi",
+    "conference": "Nature Reviews Neuroscience 27 (11), 731, 2026",
+    "links": {
+      "paper": "https://doi.org/10.1038/s41583-026-01082-w"
+    },
+    "year": 2026,
+    "type": "journal",
+    "sources": [
+      "https://openalex.org/W7212741679",
+      "https://pubmed.ncbi.nlm.nih.gov/42736405/"
+    ]
+  },
+  {
+    "title": "State-Dependent Movement Encoding of Complex Handwriting in Human Motor Cortex",
+    "authors": "Yu Qi, Xinyun Zhu, Xinzhu Xiong, Xiaomeng Yang, Nai Ding, Hemmings Wu, Kedi Xu, Junming Zhu, Jianmin Zhang, Yueming Wang",
+    "conference": "Brain-Computer Interface Research: A State-of-the-Art Summary 13, 63–69, 2026",
+    "links": {
+      "paper": "https://doi.org/10.1007/978-3-032-25828-1_8"
+    },
+    "year": 2026,
+    "type": "chapter",
+    "sources": [
+      "https://openalex.org/W7172433894",
+      "https://doi.org/10.1007/978-3-032-25828-1"
+    ]
+  },
+  {
+    "title": "Reducing Semantic Mismatch in Brain-to-Text Decoding Through Personalized Multimodal Masking",
+    "authors": "Jiaxuan Chen, Yu Qi, Yueming Wang, Gang Pan",
+    "conference": "International Conference on Learning Representations (ICLR), 2026",
+    "links": {
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/706338a08f9378b708f21cbf5686e617-Abstract-Conference.html"
+    },
+    "year": 2026,
+    "type": "conference",
+    "sources": [
+      "https://openalex.org/W7236528237"
+    ]
+  },
+  {
+    "title": "A 310μW Dynamic Ensemble Bayesian Filter Based ASIC with 94.2% Decoding Accuracy for Chinese Handwriting Trajectory Reconstruction",
+    "authors": "Jinyan He, Kangyu Su, Xinyun Zhu, Yu Qi, Yueming Wang, Jian Xu",
+    "conference": "IEEE Custom Integrated Circuits Conference (CICC), 1–4, 2026",
+    "links": {
+      "paper": "https://doi.org/10.1109/cicc65509.2026.11509504"
+    },
+    "year": 2026,
+    "type": "conference",
+    "sources": [
+      "https://openalex.org/W7161126193"
+    ]
+  },
+  {
+    "title": "A neuromorphic spike sorter with reset-to-mod spiking neural networks",
+    "authors": "Hang Yu, Yu Qi, Gang Pan",
+    "conference": "Brain-Apparatus Communication: A Journal of Bacomics 5 (1), 2638613, 2026",
+    "links": {
+      "paper": "https://doi.org/10.1080/27706710.2026.2638613"
+    },
+    "year": 2026,
+    "type": "journal",
+    "sources": [
+      "https://openalex.org/W7134962495"
+    ]
+  },
+  {
+    "title": "Surrogate deep neural networks reveal hierarchical handwriting encoding in the human motor cortex",
+    "authors": "Jiajun Chen, Tianqi Xu, Xinzhu Xiong, Xiaomeng Yang, Yueming Wang, Yu Qi",
+    "conference": "Cell Reports 45 (1), 116837, 2026",
+    "links": {
+      "paper": "https://doi.org/10.1016/j.celrep.2025.116837"
     },
     "year": 2026,
     "thumbnail": "yuqi/images/publications/preview-00.png",
-    "type": "journal"
+    "type": "journal",
+    "sources": [
+      "https://linkinghub.elsevier.com/retrieve/pii/S2211124725016092",
+      "https://openalex.org/W7117533607",
+      "https://pubmed.ncbi.nlm.nih.gov/41474622/",
+      "https://orcid.org/0000-0002-9789-8907"
+    ]
   },
   {
     "title": "Quantifying Knowledge During Full-Layer ANN-to-SNN Knowledge Distillation",
-    "authors": "D Hong, Y Qi, Y Wang",
-    "conference": "Pattern Recognition, 113066, 2026",
+    "authors": "Di Hong, Yu Qi, Yueming Wang",
+    "conference": "Pattern Recognition 175, 113066, 2026",
     "links": {
-      "paper": "https://linkinghub.elsevier.com/retrieve/pii/S0031320326000294"
+      "paper": "https://doi.org/10.1016/j.patcog.2026.113066"
     },
     "year": 2026,
     "thumbnail": "yuqi/images/publications/preview-01.png",
     "sources": [
-      "https://dblp.org/rec/journals/pr/HongQW26"
+      "https://dblp.org/rec/journals/pr/HongQW26",
+      "https://linkinghub.elsevier.com/retrieve/pii/S0031320326000294",
+      "https://openalex.org/W7123361657",
+      "https://orcid.org/0000-0002-9789-8907"
     ],
     "type": "journal"
   },
   {
     "title": "Neuromorphic neural decoding model towards high-performance neuroprosthetics",
     "authors": "Yuan Wang, Tao Fang, Yu Qi, Gang Pan",
-    "conference": "Neurocomputing",
+    "conference": "Neurocomputing 703, 134742, 2026",
     "links": {
+      "paper": "https://doi.org/10.1016/j.neucom.2026.134742",
       "DBLP": "https://dblp.org/rec/journals/ijon/WangFQP26"
     },
     "year": 2026,
     "type": "journal",
     "sources": [
-      "https://dblp.org/rec/journals/ijon/WangFQP26"
+      "https://dblp.org/rec/journals/ijon/WangFQP26",
+      "https://openalex.org/W7201838103",
+      "https://orcid.org/0000-0002-9789-8907"
     ]
   },
   {
@@ -70,23 +205,31 @@
     "authors": "W Ming, Y Zheng, Q Lian, C Shen, Y Zhang, Z Wang, S Wang, F Li, ...",
     "conference": "Clinical Neurophysiology, 2111478, 2025",
     "links": {
+      "paper": "https://doi.org/10.1016/j.clinph.2025.2111478",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:SP6oXDckpogC"
     },
     "year": 2025,
     "thumbnail": "yuqi/images/publications/preview-02.png",
-    "type": "journal"
+    "type": "journal",
+    "sources": [
+      "https://openalex.org/W4417299147",
+      "https://pubmed.ncbi.nlm.nih.gov/41421050/"
+    ]
   },
   {
     "title": "State-Dependent Neural Decoding of Complex Handwriting via Mixture of Experts with Recurrent Routing",
     "authors": "L Wang, X Yang, X Xiong, Y Jia, Y Wang, Y Qi",
     "conference": "IEEE Transactions on Cognitive and Developmental Systems, 2025",
     "links": {
+      "paper": "https://doi.org/10.1109/tcds.2025.3642409",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:XiSMed-E-HIC"
     },
     "year": 2025,
     "thumbnail": "yuqi/images/publications/preview-03.png",
     "sources": [
-      "https://dblp.org/rec/journals/tamd/WangYXJWQ26"
+      "https://dblp.org/rec/journals/tamd/WangYXJWQ26",
+      "https://openalex.org/W4417201569",
+      "https://orcid.org/0000-0002-9789-8907"
     ],
     "type": "journal"
   },
@@ -95,23 +238,32 @@
     "authors": "Y Jia, Q Lian, L Wang, Y Wang, Y Qi",
     "conference": "Journal of Neural Engineering 22 (6), 066039, 2025",
     "links": {
+      "paper": "https://doi.org/10.1088/1741-2552/ae2ccd",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:dshw04ExmUIC"
     },
     "year": 2025,
     "thumbnail": "yuqi/images/publications/preview-04.png",
-    "type": "journal"
+    "type": "journal",
+    "sources": [
+      "https://openalex.org/W4417427030",
+      "https://pubmed.ncbi.nlm.nih.gov/41397373/",
+      "https://orcid.org/0000-0002-9789-8907"
+    ]
   },
   {
     "title": "Resource-efficient fully automatic spike sorter via scale-adaptive neuromorphic model",
     "authors": "H Yu, J Yu, Y Qi, G Pan",
     "conference": "Neurocomputing, 132157, 2025",
     "links": {
+      "paper": "https://doi.org/10.1016/j.neucom.2025.132157",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:nb7KW1ujOQ8C"
     },
     "year": 2025,
     "thumbnail": "yuqi/images/publications/preview-05.png",
     "sources": [
-      "https://dblp.org/rec/journals/ijon/YuYQP26"
+      "https://dblp.org/rec/journals/ijon/YuYQP26",
+      "https://openalex.org/W4416702095",
+      "https://orcid.org/0000-0002-9789-8907"
     ],
     "type": "journal"
   },
@@ -120,12 +272,16 @@
     "authors": "H Sun, Z Wang, Y Qi, Y Wang",
     "conference": "Patterns 6 (11), 2025",
     "links": {
+      "paper": "https://doi.org/10.1016/j.patter.2025.101394",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:1sJd4Hv_s6UC"
     },
     "year": 2025,
     "thumbnail": "yuqi/images/publications/preview-06.png",
     "sources": [
-      "https://dblp.org/rec/journals/patterns/SunWQW25"
+      "https://dblp.org/rec/journals/patterns/SunWQW25",
+      "https://openalex.org/W4415388692",
+      "https://pubmed.ncbi.nlm.nih.gov/41328166/",
+      "https://orcid.org/0000-0002-9789-8907"
     ],
     "type": "journal"
   },
@@ -134,12 +290,14 @@
     "authors": "P Wang, Y Qi, Y Wang, G Pan",
     "conference": "Forty-second International Conference on Machine Learning, 2025",
     "links": {
+      "paper": "https://proceedings.mlr.press/v267/wang25cf.html",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:bFI3QPDXJZMC"
     },
     "year": 2025,
     "thumbnail": "yuqi/images/publications/preview-07.png",
     "sources": [
-      "https://dblp.org/rec/conf/icml/WangQ0025"
+      "https://dblp.org/rec/conf/icml/WangQ0025",
+      "https://openalex.org/W7238646699"
     ],
     "type": "conference"
   },
@@ -148,12 +306,15 @@
     "authors": "D Hong, Y Qi, Y Wang",
     "conference": "Neurocomputing, 131351, 2025",
     "links": {
+      "paper": "https://doi.org/10.1016/j.neucom.2025.131351",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:bEWYMUwI8FkC"
     },
     "year": 2025,
     "thumbnail": "yuqi/images/publications/preview-08.png",
     "sources": [
-      "https://dblp.org/rec/journals/ijon/HongQW25"
+      "https://dblp.org/rec/journals/ijon/HongQW25",
+      "https://openalex.org/W4414010630",
+      "https://orcid.org/0000-0002-9789-8907"
     ],
     "type": "journal"
   },
@@ -162,12 +323,16 @@
     "authors": "P Wang, Y Qi, G Pan",
     "conference": "IEEE Transactions on Biomedical Engineering, 2025",
     "links": {
+      "paper": "https://doi.org/10.1109/tbme.2025.3577222",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:EUQCXRtRnyEC"
     },
     "year": 2025,
     "thumbnail": "yuqi/images/publications/preview-09.png",
     "sources": [
-      "https://dblp.org/rec/journals/tbe/WangQP26"
+      "https://dblp.org/rec/journals/tbe/WangQP26",
+      "https://openalex.org/W4411337058",
+      "https://pubmed.ncbi.nlm.nih.gov/40522806/",
+      "https://orcid.org/0000-0002-9789-8907"
     ],
     "type": "journal"
   },
@@ -176,12 +341,16 @@
     "authors": "Q Lian, Y Wang, Y Qi",
     "conference": "IEEE Journal of Biomedical and Health Informatics, 2025",
     "links": {
+      "paper": "https://doi.org/10.1109/jbhi.2025.3578627",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:UxriW0iASnsC"
     },
     "year": 2025,
     "thumbnail": "yuqi/images/publications/preview-10.png",
     "sources": [
-      "https://dblp.org/rec/journals/titb/LianWQ25"
+      "https://dblp.org/rec/journals/titb/LianWQ25",
+      "https://openalex.org/W4411203406",
+      "https://pubmed.ncbi.nlm.nih.gov/40498623/",
+      "https://orcid.org/0000-0002-9789-8907"
     ],
     "type": "journal"
   },
@@ -190,13 +359,17 @@
     "authors": "J Chen, Y Qi, Y Wang, G Pan",
     "conference": "IEEE Transactions on Image Processing, 2025",
     "links": {
+      "paper": "https://doi.org/10.1109/tip.2025.3572784",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:dhFuZR0502QC"
     },
     "year": 2025,
     "thumbnail": "yuqi/images/publications/preview-11.png",
     "sources": [
       "https://dblp.org/rec/journals/tip/ChenQWP25",
-      "https://dblp.org/rec/journals/corr/abs-2309-15729"
+      "https://dblp.org/rec/journals/corr/abs-2309-15729",
+      "https://openalex.org/W4410949486",
+      "https://pubmed.ncbi.nlm.nih.gov/40456074/",
+      "https://orcid.org/0000-0002-9789-8907"
     ],
     "type": "journal"
   },
@@ -216,23 +389,31 @@
     "authors": "Y Qi, X Zhu, X Xiong, X Yang, N Ding, H Wu, K Xu, J Zhu, J Zhang, ...",
     "conference": "Nature Human Behaviour 9 (6), 1260-1271, 2025",
     "links": {
+      "paper": "https://doi.org/10.1038/s41562-025-02157-x",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:dfsIfKJdRG4C"
     },
     "year": 2025,
     "thumbnail": "yuqi/images/publications/preview-13.png",
-    "type": "journal"
+    "type": "journal",
+    "sources": [
+      "https://openalex.org/W4409148785",
+      "https://pubmed.ncbi.nlm.nih.gov/40175631/",
+      "https://orcid.org/0000-0002-9789-8907"
+    ]
   },
   {
     "title": "Cauchy diffusion: A heavy-tailed denoising diffusion probabilistic model for speech synthesis",
     "authors": "Q Lian, Y Qi, Y Wang",
     "conference": "Proceedings of the AAAI Conference on Artificial Intelligence 39 (23), 24549…, 2025",
     "links": {
+      "paper": "https://doi.org/10.1609/aaai.v39i23.34634",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:pyW8ca7W8N0C"
     },
     "year": 2025,
     "thumbnail": "yuqi/images/publications/preview-15.png",
     "sources": [
-      "https://dblp.org/rec/conf/aaai/LianQW25"
+      "https://dblp.org/rec/conf/aaai/LianQW25",
+      "https://openalex.org/W4409362879"
     ],
     "type": "conference"
   },
@@ -241,12 +422,14 @@
     "authors": "X Tan, Y Qi, Y Wang",
     "conference": "Proceedings of the AAAI Conference on Artificial Intelligence 39 (13), 14396…, 2025",
     "links": {
+      "paper": "https://doi.org/10.1609/aaai.v39i13.33577",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:cFHS6HbyZ2cC"
     },
     "year": 2025,
     "thumbnail": "yuqi/images/publications/preview-16.png",
     "sources": [
-      "https://dblp.org/rec/conf/aaai/TanQW25"
+      "https://dblp.org/rec/conf/aaai/TanQW25",
+      "https://openalex.org/W4409365274"
     ],
     "type": "conference"
   },
@@ -255,12 +438,14 @@
     "authors": "J Chen, Y Qi, Y Wang, G Pan",
     "conference": "Proceedings of the IEEE/CVF International Conference on Computer Vision…, 2025",
     "links": {
+      "paper": "https://doi.org/10.1109/iccv51701.2025.02037",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:CHSYGLWDkRkC"
     },
     "year": 2025,
     "thumbnail": "yuqi/images/publications/preview-17.png",
     "sources": [
-      "https://dblp.org/rec/conf/iccv/ChenQWP25"
+      "https://dblp.org/rec/conf/iccv/ChenQWP25",
+      "https://openalex.org/W7160030296"
     ],
     "type": "conference"
   },
@@ -269,12 +454,16 @@
     "authors": "Shi Liu, Yu Qi, Shaohua Hu, Ning Wei, Jianmin Zhang, Junming Zhu, Hemmings Wu, Hailan Hu, Yuxiao Yang, Yueming Wang",
     "conference": "IEEE J. Biomed. Health Informatics",
     "links": {
+      "paper": "https://doi.org/10.1109/jbhi.2025.3566057",
       "DBLP": "https://dblp.org/rec/journals/titb/LiuQHWZZWHYW25"
     },
     "year": 2025,
     "type": "journal",
     "sources": [
-      "https://dblp.org/rec/journals/titb/LiuQHWZZWHYW25"
+      "https://dblp.org/rec/journals/titb/LiuQHWZZWHYW25",
+      "https://openalex.org/W4409991229",
+      "https://pubmed.ncbi.nlm.nih.gov/40310745/",
+      "https://orcid.org/0000-0002-9789-8907"
     ]
   },
   {
@@ -282,12 +471,14 @@
     "authors": "Xianhan Tan, Binli Luo, Yu Qi, Yueming Wang",
     "conference": "NeurIPS",
     "links": {
+      "paper": "https://doi.org/10.52202/085713-2889",
       "DBLP": "https://dblp.org/rec/conf/nips/TanLQW25"
     },
     "year": 2025,
     "type": "conference",
     "sources": [
-      "https://dblp.org/rec/conf/nips/TanLQW25"
+      "https://dblp.org/rec/conf/nips/TanLQW25",
+      "https://openalex.org/W7196941322"
     ]
   },
   {
@@ -295,23 +486,31 @@
     "authors": "X Yang, X Xiong, X Li, Q Lian, J Zhu, J Zhang, Y Qi, Y Wang",
     "conference": "IEEE Transactions on Neural Systems and Rehabilitation Engineering 32, 4230-4239, 2024",
     "links": {
+      "paper": "https://doi.org/10.1109/tnsre.2024.3492191",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&cstart=20&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:rO6llkc54NcC"
     },
     "year": 2024,
     "thumbnail": "yuqi/images/publications/preview-18.png",
-    "type": "journal"
+    "type": "journal",
+    "sources": [
+      "https://openalex.org/W4404102580",
+      "https://pubmed.ncbi.nlm.nih.gov/39504276/",
+      "https://orcid.org/0000-0002-9789-8907"
+    ]
   },
   {
     "title": "Neuromorphic model-based neural decoders for brain-computer interfaces: a comparative study",
     "authors": "Y Weng, Y Qi, Y Wang, G Pan",
     "conference": "2024 IEEE Biomedical Circuits and Systems Conference (BioCAS), 1-4, 2024",
     "links": {
+      "paper": "https://doi.org/10.1109/biocas61083.2024.10798332",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&cstart=20&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:zA6iFVUQeVQC"
     },
     "year": 2024,
     "thumbnail": "yuqi/images/publications/preview-19.png",
     "sources": [
-      "https://dblp.org/rec/conf/biocas/WengQW024"
+      "https://dblp.org/rec/conf/biocas/WengQW024",
+      "https://openalex.org/W4405709511"
     ],
     "type": "conference"
   },
@@ -320,34 +519,48 @@
     "authors": "X Tan, Q Lian, J Zhu, J Zhang, Y Wang, Y Qi",
     "conference": "IEEE Transactions on Neural Systems and Rehabilitation Engineering 32, 3432-3441, 2024",
     "links": {
+      "paper": "https://doi.org/10.1109/tnsre.2024.3457313",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&cstart=20&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:ZHo1McVdvXMC"
     },
     "year": 2024,
     "thumbnail": "yuqi/images/publications/preview-20.png",
-    "type": "journal"
+    "type": "journal",
+    "sources": [
+      "https://openalex.org/W4402401739",
+      "https://pubmed.ncbi.nlm.nih.gov/39255187/",
+      "https://orcid.org/0000-0002-9789-8907"
+    ]
   },
   {
     "title": "Revealing unexpected complex encoding but simple decoding mechanisms in motor cortex via separating behaviorally relevant neural signals",
     "authors": "Y Li, X Zhu, Y Qi, Y Wang",
     "conference": "eLife 12, RP87881, 2024",
     "links": {
+      "paper": "https://doi.org/10.7554/elife.87881.4",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&cstart=20&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:r0BpntZqJG4C"
     },
     "year": 2024,
     "thumbnail": "yuqi/images/publications/preview-21.png",
-    "type": "journal"
+    "type": "journal",
+    "sources": [
+      "https://openalex.org/W4384343106",
+      "https://pubmed.ncbi.nlm.nih.gov/39120996/"
+    ]
   },
   {
     "title": "Decoding Joint-Level Hand Movements With Intracortical Neural Signals in a Human Brain-Computer Interface",
     "authors": "H Sun, Y Qi, X Wu, J Zhu, J Zhang, Y Wang",
     "conference": "IEEE Transactions on Cognitive and Developmental Systems 16 (6), 2100-2109, 2024",
     "links": {
+      "paper": "https://doi.org/10.1109/tcds.2024.3409555",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&cstart=20&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:g5m5HwL7SMYC"
     },
     "year": 2024,
     "thumbnail": "yuqi/images/publications/preview-22.png",
     "sources": [
-      "https://dblp.org/rec/journals/tamd/SunQWZZW24"
+      "https://dblp.org/rec/journals/tamd/SunQWZZW24",
+      "https://openalex.org/W4399343186",
+      "https://orcid.org/0000-0002-9789-8907"
     ],
     "type": "journal"
   },
@@ -367,12 +580,14 @@
     "authors": "J Chen, Y Qi, Y Wang, G Pan",
     "conference": "Proceedings of the AAAI Conference on Artificial Intelligence 38 (10), 11302…, 2024",
     "links": {
+      "paper": "https://doi.org/10.1609/aaai.v38i10.29009",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&cstart=20&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:M3ejUd6NZC8C"
     },
     "year": 2024,
     "thumbnail": "yuqi/images/publications/preview-24.png",
     "sources": [
-      "https://dblp.org/rec/conf/aaai/0007QW024"
+      "https://dblp.org/rec/conf/aaai/0007QW024",
+      "https://openalex.org/W4393160256"
     ],
     "type": "conference"
   },
@@ -381,11 +596,16 @@
     "authors": "X Ma, Y Qi, C Xu, Y Weng, J Yu, X Sun, Y Yu, Y Wu, J Gao, J Li, Y Shu, ...",
     "conference": "Human Brain Mapping 45 (4), e26586, 2024",
     "links": {
+      "paper": "https://doi.org/10.1002/hbm.26586",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&cstart=20&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:4TOpqqG69KYC"
     },
     "year": 2024,
     "thumbnail": "yuqi/images/publications/preview-25.png",
-    "type": "journal"
+    "type": "journal",
+    "sources": [
+      "https://openalex.org/W4392485750",
+      "https://pubmed.ncbi.nlm.nih.gov/38433651/"
+    ]
   },
   {
     "title": "Human Motor Cortex Encodes Complex Handwriting Through a Sequence of Primitive Neural States",
@@ -403,12 +623,14 @@
     "authors": "J Chen, Y Qi, Y Wang, G Pan",
     "conference": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2024",
     "links": {
+      "paper": "https://doi.org/10.1109/cvpr52733.2024.02569",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LJ9ClwoAAAAJ&cstart=20&sortby=pubdate&citation_for_view=LJ9ClwoAAAAJ:HoB7MX3m0LUC"
     },
     "year": 2024,
     "thumbnail": "yuqi/images/publications/preview-27.png",
     "sources": [
-      "https://dblp.org/rec/conf/cvpr/0007QW024"
+      "https://dblp.org/rec/conf/cvpr/0007QW024",
+      "https://openalex.org/W4402704514"
     ],
     "type": "conference"
   },
@@ -417,13 +639,17 @@
     "authors": "Hanwen Wang, Yu Qi, Lin Yao, Yueming Wang, Dario Farina, Gang Pan",
     "conference": "IEEE Trans. Neural Networks Learn. Syst.",
     "links": {
+      "paper": "https://doi.org/10.1109/tnnls.2023.3305621",
       "DBLP": "https://dblp.org/rec/journals/tnn/WangQYWFP24"
     },
     "year": 2024,
     "type": "journal",
     "sources": [
       "https://dblp.org/rec/journals/tnn/WangQYWFP24",
-      "https://dblp.org/rec/journals/corr/abs-2309-03209"
+      "https://dblp.org/rec/journals/corr/abs-2309-03209",
+      "https://openalex.org/W4386275793",
+      "https://pubmed.ncbi.nlm.nih.gov/37647178/",
+      "https://orcid.org/0000-0002-9789-8907"
     ]
   },
   {
@@ -431,12 +657,87 @@
     "authors": "Chenkai Zhang, Yu Qi, Yueming Wang",
     "conference": "IEEE Trans. Emerg. Top. Comput. Intell.",
     "links": {
+      "paper": "https://doi.org/10.1109/tetci.2023.3320565",
       "DBLP": "https://dblp.org/rec/journals/tetci/ZhangQW24"
     },
     "year": 2024,
     "type": "journal",
     "sources": [
-      "https://dblp.org/rec/journals/tetci/ZhangQW24"
+      "https://dblp.org/rec/journals/tetci/ZhangQW24",
+      "https://openalex.org/W4387490184",
+      "https://orcid.org/0000-0002-9789-8907"
+    ]
+  },
+  {
+    "title": "Encrypt with Your Mind: Reliable and Revocable Brain Biometrics via Multidimensional Gaussian Fitted Bit Allocation",
+    "authors": "Ming Li, Yu Qi, Gang Pan",
+    "conference": "Bioengineering 10 (8), 912, 2023",
+    "links": {
+      "paper": "https://doi.org/10.3390/bioengineering10080912"
+    },
+    "year": 2023,
+    "type": "journal",
+    "sources": [
+      "https://openalex.org/W4385461524",
+      "https://pubmed.ncbi.nlm.nih.gov/37627797/",
+      "https://orcid.org/0000-0002-9789-8907"
+    ]
+  },
+  {
+    "title": "Optimal Feature Analysis for Identification Based on Intracranial Brain Signals with Machine Learning Algorithms",
+    "authors": "Ming Li, Yu Qi, Gang Pan",
+    "conference": "Bioengineering 10 (7), 801, 2023",
+    "links": {
+      "paper": "https://doi.org/10.3390/bioengineering10070801"
+    },
+    "year": 2023,
+    "type": "journal",
+    "sources": [
+      "https://openalex.org/W4383226664",
+      "https://pubmed.ncbi.nlm.nih.gov/37508828/",
+      "https://orcid.org/0000-0002-9789-8907"
+    ]
+  },
+  {
+    "title": "Neuromorphic computing facilitates deep brain-machine fusion for high-performance neuroprosthesis",
+    "authors": "Yu Qi, Jiajun Chen, Yueming Wang",
+    "conference": "Frontiers in Neuroscience 17, 1153985, 2023",
+    "links": {
+      "paper": "https://doi.org/10.3389/fnins.2023.1153985"
+    },
+    "year": 2023,
+    "type": "journal",
+    "sources": [
+      "https://openalex.org/W4378746276",
+      "https://pubmed.ncbi.nlm.nih.gov/37250394/"
+    ]
+  },
+  {
+    "title": "Phase-amplitude coupling-based adaptive filters for neural signal decoding",
+    "authors": "Jiajun Li, Yu Qi, Gang Pan",
+    "conference": "Frontiers in Neuroscience 17, 1153568, 2023",
+    "links": {
+      "paper": "https://doi.org/10.3389/fnins.2023.1153568"
+    },
+    "year": 2023,
+    "type": "journal",
+    "sources": [
+      "https://openalex.org/W4367679016",
+      "https://pubmed.ncbi.nlm.nih.gov/37205052/"
+    ]
+  },
+  {
+    "title": "Editorial: The intersection of artificial intelligence and brain for high-performance neuroprosthesis and cyborg systems",
+    "authors": "Yu Qi, Yu Sun, Quanying Liu, Qiaosheng Zhang, Hanshu Cai, Qian Zheng",
+    "conference": "Frontiers in Neuroscience 17, 1133002, 2023",
+    "links": {
+      "paper": "http://dx.doi.org/10.3389/fnins.2023.1133002"
+    },
+    "year": 2023,
+    "type": "journal",
+    "sources": [
+      "https://openalex.org/W4321789770",
+      "https://pubmed.ncbi.nlm.nih.gov/37065928/"
     ]
   },
   {
@@ -444,12 +745,15 @@
     "authors": "Xuyun Sun, Yu Qi, Yueming Wang, Gang Pan",
     "conference": "IEEE Trans. Cogn. Dev. Syst.",
     "links": {
+      "paper": "https://doi.org/10.1109/tcds.2022.3159285",
       "DBLP": "https://dblp.org/rec/journals/tamd/SunQWP23"
     },
     "year": 2023,
     "type": "journal",
     "sources": [
-      "https://dblp.org/rec/journals/tamd/SunQWP23"
+      "https://dblp.org/rec/journals/tamd/SunQWP23",
+      "https://openalex.org/W4226193961",
+      "https://orcid.org/0000-0002-9789-8907"
     ]
   },
   {
@@ -470,24 +774,30 @@
     "authors": "Jiaxuan Chen, Yu Qi, Gang Pan",
     "conference": "ICML",
     "links": {
+      "paper": "https://proceedings.mlr.press/v202/chen23v.html",
       "DBLP": "https://dblp.org/rec/conf/icml/0007Q023"
     },
     "year": 2023,
     "type": "conference",
     "sources": [
-      "https://dblp.org/rec/conf/icml/0007Q023"
+      "https://dblp.org/rec/conf/icml/0007Q023",
+      "https://openalex.org/W7238654193"
     ]
   },
   {
-    "title": "NeuSort: An Automatic Adaptive Spike Sorting Approach with Neuromorphic Models",
+    "title": "NeuSort: an automatic adaptive spike sorting approach with neuromorphic models",
     "authors": "Hang Yu, Yu Qi, Gang Pan",
-    "conference": "CoRR abs/2304.10273",
+    "conference": "Journal of Neural Engineering 20 (5), 056006, 2023",
     "links": {
-      "paper": "https://arxiv.org/abs/2304.10273"
+      "paper": "https://doi.org/10.1088/1741-2552/acf61d",
+      "preprint": "https://arxiv.org/abs/2304.10273"
     },
     "year": 2023,
-    "type": "preprint",
+    "type": "journal",
     "sources": [
+      "https://openalex.org/W4386388638",
+      "https://pubmed.ncbi.nlm.nih.gov/37659393/",
+      "https://orcid.org/0000-0002-9789-8907",
       "https://dblp.org/rec/journals/corr/abs-2304-10273"
     ]
   },
@@ -511,12 +821,14 @@
     "authors": "Xiaodi Wu, Yu Qi, Xinyun Zhu, Kedi Xu, Junming Zhu, Jianmin Zhang, Yueming Wang",
     "conference": "CICAI",
     "links": {
+      "paper": "https://doi.org/10.1007/978-3-031-20503-3_47",
       "DBLP": "https://dblp.org/rec/conf/cicai/WuQZXZZW22"
     },
     "year": 2022,
     "type": "conference",
     "sources": [
-      "https://dblp.org/rec/conf/cicai/WuQZXZZW22"
+      "https://dblp.org/rec/conf/cicai/WuQZXZZW22",
+      "https://openalex.org/W4312674018"
     ]
   },
   {
@@ -524,12 +836,14 @@
     "authors": "Huaqin Sun, Yu Qi, Yueming Wang",
     "conference": "HBAI@IJCAI",
     "links": {
+      "paper": "https://doi.org/10.1007/978-981-19-8222-4_2",
       "DBLP": "https://dblp.org/rec/conf/ijcai/SunQW22"
     },
     "year": 2022,
     "type": "conference",
     "sources": [
-      "https://dblp.org/rec/conf/ijcai/SunQW22"
+      "https://dblp.org/rec/conf/ijcai/SunQW22",
+      "https://openalex.org/W4310122334"
     ]
   },
   {
@@ -537,12 +851,16 @@
     "authors": "Zhao Feng, Yi Sun, Linze Qian, Yu Qi, Yueming Wang, Cuntai Guan, Yu Sun",
     "conference": "IEEE Trans. Biomed. Eng.",
     "links": {
+      "paper": "https://doi.org/10.1109/tbme.2021.3115799",
       "DBLP": "https://dblp.org/rec/journals/tbe/FengSQQWGS22"
     },
     "year": 2022,
     "type": "journal",
     "sources": [
-      "https://dblp.org/rec/journals/tbe/FengSQQWGS22"
+      "https://dblp.org/rec/journals/tbe/FengSQQWGS22",
+      "https://openalex.org/W3201745010",
+      "https://pubmed.ncbi.nlm.nih.gov/34582344/",
+      "https://orcid.org/0000-0002-9789-8907"
     ]
   },
   {
@@ -550,13 +868,17 @@
     "authors": "Yu Qi, Xinyun Zhu, Kedi Xu, Feixiao Ren, Hongjie Jiang, Junming Zhu, Jianmin Zhang, Gang Pan, Yueming Wang",
     "conference": "IEEE Trans. Biomed. Eng.",
     "links": {
+      "paper": "https://doi.org/10.1109/tbme.2022.3182588",
       "DBLP": "https://dblp.org/rec/journals/tbe/QiZXRJZZPW22"
     },
     "year": 2022,
     "type": "journal",
     "sources": [
       "https://dblp.org/rec/journals/tbe/QiZXRJZZPW22",
-      "https://dblp.org/rec/journals/corr/abs-2204-11840"
+      "https://dblp.org/rec/journals/corr/abs-2204-11840",
+      "https://openalex.org/W4224998190",
+      "https://pubmed.ncbi.nlm.nih.gov/35700258/",
+      "https://orcid.org/0000-0002-9789-8907"
     ]
   },
   {
@@ -564,12 +886,15 @@
     "authors": "Yu Qi, Ling Ding, Yueming Wang, Gang Pan",
     "conference": "IEEE Trans. Cogn. Dev. Syst.",
     "links": {
+      "paper": "https://doi.org/10.1109/tcds.2021.3100270",
       "DBLP": "https://dblp.org/rec/journals/tamd/QiDWP22"
     },
     "year": 2022,
     "type": "journal",
     "sources": [
-      "https://dblp.org/rec/journals/tamd/QiDWP22"
+      "https://dblp.org/rec/journals/tamd/QiDWP22",
+      "https://openalex.org/W3183778737",
+      "https://orcid.org/0000-0002-9789-8907"
     ]
   },
   {
@@ -577,12 +902,14 @@
     "authors": "Weihan Li, Yu Qi, Gang Pan",
     "conference": "NeurIPS",
     "links": {
+      "paper": "https://doi.org/10.52202/068431-0482",
       "DBLP": "https://dblp.org/rec/conf/nips/LiQ022"
     },
     "year": 2022,
     "type": "conference",
     "sources": [
-      "https://dblp.org/rec/conf/nips/LiQ022"
+      "https://dblp.org/rec/conf/nips/LiQ022",
+      "https://openalex.org/W7133198571"
     ]
   },
   {
@@ -590,12 +917,15 @@
     "authors": "Hanwen Wang, Yu Qi, Hang Yu, Yueming Wang, Cong Liu, Guoping Hu, Gang Pan",
     "conference": "IEEE Trans. Cogn. Dev. Syst.",
     "links": {
+      "paper": "https://doi.org/10.1109/tcds.2021.3053455",
       "DBLP": "https://dblp.org/rec/journals/tamd/WangQYWLHP22"
     },
     "year": 2022,
     "type": "journal",
     "sources": [
-      "https://dblp.org/rec/journals/tamd/WangQYWLHP22"
+      "https://dblp.org/rec/journals/tamd/WangQYWLHP22",
+      "https://openalex.org/W3122188363",
+      "https://orcid.org/0000-0002-9789-8907"
     ]
   },
   {
@@ -603,12 +933,14 @@
     "authors": "Yu Qi, Zhentao Pan, Gang Pan, Yueming Wang",
     "conference": "Neurocomputing",
     "links": {
+      "paper": "https://doi.org/10.1016/j.neucom.2022.09.084",
       "DBLP": "https://dblp.org/rec/journals/ijon/QiPPW22"
     },
     "year": 2022,
     "type": "journal",
     "sources": [
-      "https://dblp.org/rec/journals/ijon/QiPPW22"
+      "https://dblp.org/rec/journals/ijon/QiPPW22",
+      "https://openalex.org/W4296520152"
     ]
   },
   {
@@ -616,12 +948,14 @@
     "authors": "Xinyun Zhu, Yu Qi, Gang Pan, Yueming Wang",
     "conference": "NeurIPS",
     "links": {
+      "paper": "https://doi.org/10.52202/068431-1640",
       "DBLP": "https://dblp.org/rec/conf/nips/ZhuQ0W22"
     },
     "year": 2022,
     "type": "conference",
     "sources": [
-      "https://dblp.org/rec/conf/nips/ZhuQ0W22"
+      "https://dblp.org/rec/conf/nips/ZhuQ0W22",
+      "https://openalex.org/W7133209816"
     ]
   },
   {
@@ -638,16 +972,33 @@
     ]
   },
   {
+    "title": "Incorporating Task-Related Information in Dimensionality Reduction of Neural Population Using Autoencoders",
+    "authors": "Qi Lian, Yunzhu Liu, Yu Zhao, Yu Qi",
+    "conference": "Human Brain and Artificial Intelligence (HBAI 2020), 56–71, 2021",
+    "links": {
+      "paper": "https://doi.org/10.1007/978-981-16-1288-6_4"
+    },
+    "year": 2021,
+    "type": "workshop",
+    "sources": [
+      "https://openalex.org/W3149272766",
+      "https://doi.org/10.1007/978-981-16-1288-6"
+    ]
+  },
+  {
     "title": "A Brain Biometric-based Identification Approach Using Local Field Potentials",
     "authors": "Ming Li, Huan Gao, Yu Qi, Gang Pan",
     "conference": "EMBC",
     "links": {
+      "paper": "https://doi.org/10.1109/embc46164.2021.9630079",
       "DBLP": "https://dblp.org/rec/conf/embc/LiGQP21"
     },
     "year": 2021,
     "type": "conference",
     "sources": [
-      "https://dblp.org/rec/conf/embc/LiGQP21"
+      "https://dblp.org/rec/conf/embc/LiGQP21",
+      "https://openalex.org/W4200235166",
+      "https://pubmed.ncbi.nlm.nih.gov/34891483/"
     ]
   },
   {
@@ -655,12 +1006,15 @@
     "authors": "Weihan Li, Cunle Qian, Yu Qi, Yiwen Wang, Yueming Wang, Gang Pan",
     "conference": "EMBC",
     "links": {
+      "paper": "https://doi.org/10.1109/embc46164.2021.9630019",
       "DBLP": "https://dblp.org/rec/conf/embc/LiQQWWP21"
     },
     "year": 2021,
     "type": "conference",
     "sources": [
-      "https://dblp.org/rec/conf/embc/LiQQWWP21"
+      "https://dblp.org/rec/conf/embc/LiQQWWP21",
+      "https://openalex.org/W4200147309",
+      "https://pubmed.ncbi.nlm.nih.gov/34892531/"
     ]
   },
   {
@@ -668,12 +1022,15 @@
     "authors": "Hang Yu, Yu Qi, Hanwen Wang, Gang Pan",
     "conference": "EMBC",
     "links": {
+      "paper": "https://doi.org/10.1109/embc46164.2021.9630645",
       "DBLP": "https://dblp.org/rec/conf/embc/YuQWP21"
     },
     "year": 2021,
     "type": "conference",
     "sources": [
-      "https://dblp.org/rec/conf/embc/YuQWP21"
+      "https://dblp.org/rec/conf/embc/YuQWP21",
+      "https://openalex.org/W4200393368",
+      "https://pubmed.ncbi.nlm.nih.gov/34892323/"
     ]
   },
   {

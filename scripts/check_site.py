@@ -15,15 +15,17 @@ from urllib.parse import unquote, urlsplit
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = (
+EVENTS = json.loads((ROOT / "site-data/events.json").read_text(encoding="utf-8"))
+LAB_PAGES = (
     "index.html",
     "events/index.html",
+    *(f"events/{event['slug']}/index.html" for event in EVENTS),
     "team/index.html",
     "publications/index.html",
     "paper-reading/index.html",
     "opportunities/index.html",
-    "yuqi/index.html",
 )
+PAGES = (*LAB_PAGES, *("zh/" + name for name in LAB_PAGES), "yuqi/index.html")
 
 
 def check_personal_site(errors):
@@ -113,9 +115,16 @@ class LinkChecker(HTMLParser):
         self.source = source
         self.errors = errors
         self.count = 0
+        self.lang = None
+        self.switches = []
 
     def handle_starttag(self, tag, attrs):
         context = f"{self.source.relative_to(ROOT).as_posix()}:{self.getpos()[0]}"
+        attributes = dict(attrs)
+        if tag == "html":
+            self.lang = attributes.get("lang")
+        if tag == "a" and "language-switch" in attributes.get("class", "").split():
+            self.switches.append((attributes.get("hreflang"), attributes.get("href", "")))
         if tag == "base":
             self.errors.append(f"{context}: base elements change directory-relative URL resolution")
         for name, value in attrs:
@@ -145,6 +154,18 @@ def check_html(errors):
         parser = LinkChecker(path, errors)
         parser.feed(html)
         parser.close()
+        if name != "yuqi/index.html":
+            zh = name.startswith("zh/")
+            target = name[3:] if zh else "zh/" + name
+            if parser.lang != ("zh-CN" if zh else "en"):
+                errors.append(f"{name}: incorrect document language")
+            if len(parser.switches) != 1:
+                errors.append(f"{name}: expected one language switch")
+            else:
+                language, href = parser.switches[0]
+                destination = local_target(href, path, name, errors)
+                if language != ("en" if zh else "zh-CN") or destination != (ROOT / target).parent:
+                    errors.append(f"{name}: language switch must lead to {target}")
         count += parser.count
     return count
 
@@ -171,8 +192,8 @@ def check_publications(errors):
         for field in ("authors", "conference"):
             if not isinstance(publication.get(field), str):
                 errors.append(f"{context}: {field} must be a string")
-        if publication.get("type") not in {"journal", "conference", "preprint", "workshop"}:
-            errors.append(f"{context}: type must be journal, conference, preprint, or workshop")
+        if publication.get("type") not in {"journal", "conference", "preprint", "workshop", "chapter"}:
+            errors.append(f"{context}: type must be journal, conference, preprint, workshop, or chapter")
         year = publication.get("year")
         if ("year" not in publication or
                 (year is not None and (type(year) is not int or not 1000 <= year <= 9999))):

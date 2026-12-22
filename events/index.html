@@ -4,41 +4,167 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Events and activities at BBIC Lab.">
-  <meta name="bbic-site-version" content="5dfc305300a6">
+  <meta name="bbic-site-version" content="bc3c8320398d">
+  <link rel="alternate" hreflang="zh-CN" href="../zh/events/?v=bc3c8320398d">
   <title>BBIC Lab — Events</title>
   <link rel="icon" type="image/x-icon" href="../assets/lab/favicon.ico">
   <link rel="icon" type="image/png" sizes="16x16" href="../assets/lab/favicon-16x16.png">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/lab/favicon-32x32.png">
   <link rel="stylesheet" href="../assets/lab/vendor/yale-lumen.css">
-  <link rel="stylesheet" href="../assets/lab/lab.css?v=5eefea63ca54">
-  <script src="../assets/lab/site.js?v=d4b0a9f51aa5" defer></script>
+  <link rel="stylesheet" href="../assets/lab/lab.css?v=efc72a6bbb28">
+  <script src="../assets/lab/site.js?v=ef9f78cd9f49" defer></script>
 </head>
 <body class="lab-site">
   <a class="skip-link" href="#main">Skip to content</a>
   <header>
     <nav class="navbar navbar-default navbar-fixed-top" aria-label="Main navigation">
       <div class="container-fluid">
+        <a class="language-switch" href="../zh/events/?v=bc3c8320398d" hreflang="zh-CN" lang="zh-CN" aria-label="zn（切换到中文）" title="zn（切换到中文）">zn</a>
         <div class="navbar-header">
           <button class="navbar-toggle collapsed" type="button" aria-controls="lab-navigation" aria-expanded="false" aria-label="Toggle navigation" data-nav-toggle>
             <span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
           </button>
-          <a class="navbar-brand" href="../?v=5dfc305300a6">
+          <a class="navbar-brand" href="../?v=bc3c8320398d">
             <img class="lab-logo" src="../assets/lab/bbic-logo.png" width="1375" height="809" alt="">
             <span>BBIC Lab@ZJU</span>
           </a>
         </div>
         <div class="collapse navbar-collapse" id="lab-navigation">
           <ul class="nav navbar-nav navbar-right">
-            <li><a href="../?v=5dfc305300a6">Home</a></li><li class="active"><a href="../events/?v=5dfc305300a6" aria-current="page">Events</a></li><li><a href="../team/?v=5dfc305300a6">Team</a></li><li><a href="../publications/?v=5dfc305300a6">Publications</a></li><li><a href="../paper-reading/?v=5dfc305300a6">Paper Reading</a></li><li><a href="../opportunities/?v=5dfc305300a6">Contact us</a></li>
+            <li><a href="../?v=bc3c8320398d">Home</a></li><li class="active"><a href="../events/?v=bc3c8320398d" aria-current="page">Events</a></li><li><a href="../team/?v=bc3c8320398d">Team</a></li><li><a href="../publications/?v=bc3c8320398d">Publications</a></li><li><a href="../paper-reading/?v=bc3c8320398d">Paper Reading</a></li><li><a href="../opportunities/?v=bc3c8320398d">Contact us</a></li>
           </ul>
         </div>
       </div>
     </nav>
   </header>
   <main class="container-fluid lab-main" id="main">
-    <section class="page-copy events-page" aria-labelledby="events-title">
+    <section class="events-page" aria-labelledby="events-title">
       <h1 id="events-title">Events</h1>
-      <p>Lab events and activities will be announced here.</p>
+      <h2 class="event-month"><time datetime="2026-12">December 2026</time></h2>
+      <article class="event-entry" aria-labelledby="neurips-2026">
+        <div class="event-summary">
+          <figure>
+            <a href="../events/neurips-2026/?v=bc3c8320398d"><img src="../assets/lab/events/neurips-2026/poster-s2013.jpg?v=4d4089604bd9" alt="Yao Jia next to the language BCI poster at board S2013 in Sydney."></a>
+            <figcaption data-expanded hidden>Yao Jia at poster S2013 during the evening session at the International Convention Centre Sydney.</figcaption>
+          </figure>
+          <div>
+            <p class="event-meta"><time datetime="2026-12-06" data-expanded hidden>December 6–12, 2026</time><span>Sydney, Australia</span></p>
+            <h3 class="event-title" id="neurips-2026"><a href="../events/neurips-2026/?v=bc3c8320398d">Yao Jia presents at NeurIPS 2026</a></h3>
+            <p data-collapsed>Yao Jia presented our lab’s work on language brain–computer interfaces (BCIs) at the 40th Conference on Neural Information Processing Systems.</p>
+            <p data-expanded hidden>On December 10, Yao Jia presented our lab’s work on language brain–computer interfaces (BCIs) at the 40th Conference on Neural Information Processing Systems. The project brings together researchers from Zhejiang University and Central South University to turn brain signals into text as a person attempts to speak or write by hand.</p>
+            <button type="button" class="event-more" aria-expanded="false" aria-controls="neurips-2026-body" hidden>Expand</button>
+          </div>
+        </div>
+        <div class="event-article" id="neurips-2026-body" hidden>
+      <h2>Why model context-induced noise?</h2>
+      <div class="event-discussion">
+        <div>
+          <p>Jia recalls this as one of the questions visitors asked most often. The poster illustrated it with two words. In <em>bag</em>, the lips open after /b/ to form a vowel. In <em>cab</em>, they close to make /b/ after the vowel.</p>
+          <p>These movements can change the pattern of brain activity associated with /b/. Treating all variation as random noise risks losing a clue to the intended sound. The team’s decoder learns how neighboring sounds affect the signal and uses that information to tell similar sounds apart.</p>
+        </div>
+        <figure>
+          <img src="../assets/lab/events/neurips-2026/poster-discussion.jpg" width="853" height="640" loading="lazy" alt="Jia points to the phoneme diagram as two conference attendees look on.">
+          <figcaption>Jia explains how context changes the signal for /b/.</figcaption>
+        </figure>
+      </div>
+      <aside class="event-paper" aria-labelledby="paper-title">
+        <span>Conference paper</span>
+        <h3 id="paper-title">Improving Neural Decoding Performance for Language BCIs by Explicitly Modeling Context-Induced Noise</h3>
+        <p>Yao Jia, Xianhan Tan, Binli Luo, Yueming Wang, and Yu Qi</p>
+        <a href="https://openreview.net/forum?id=uBEKcgOVRy">Read the paper</a>
+        <a href="https://neurips.cc/virtual/2026/loc/sydney/poster/148927">Poster S2013</a>
+      </aside>
+      <h2>From listening to speaking</h2>
+      <p>On December 8, Jia attended the Computational Neuroscience &amp; Brain Decoding session at ICC Sydney’s Pyrmont Theatre. In her talk on language comprehension, Alicia Zeng compared brain scans from six people listening to stories to show how the brain represents meaning.</p>
+      <div class="event-pair">
+        <figure>
+          <img src="../assets/lab/events/neurips-2026/pyrmont-theatre.jpg" width="854" height="640" loading="lazy" alt="Alicia Zeng showing a cortical map during the brain decoding session at ICC Sydney.">
+          <figcaption>Alicia Zeng presents cortical maps in Pyrmont Theatre.</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/lab/events/neurips-2026/brain2voice.jpg" width="854" height="640" loading="lazy" alt="A visitor wearing headphones listens to synthesized speech at the Brain2voice 2.0 poster.">
+          <figcaption>A visitor listens to the Brain2voice 2.0 demonstration.</figcaption>
+        </figure>
+      </div>
+      <p>That evening in the poster hall, visitors could hear what happens when researchers reverse the process. The <a href="https://neuroprosthetics-lab.github.io/brain2voice2.0/">Brain2voice 2.0</a> team played speech synthesized from brain signals recorded as a participant tried to speak. To measure intelligibility, the researchers asked listeners to write down what they heard.</p>
+      <h2>Beyond the conference</h2>
+      <p>Jia also explored the coastal paths near Bronte and found a spot on the harbour where the Sydney Opera House and Harbour Bridge lined up in a single view.</p>
+      <figure>
+        <div class="event-pair event-coast">
+          <img src="../assets/lab/events/neurips-2026/sydney-harbour.jpg" width="1057" height="800" loading="lazy" alt="The Sydney Opera House and Harbour Bridge seen from a bench across the harbour.">
+          <img src="../assets/lab/events/neurips-2026/ocean-pool.jpg" width="640" height="854" loading="lazy" alt="Waves breaking along the edge of an ocean pool on Sydney’s eastern coast.">
+        </div>
+        <figcaption>Sydney Harbour and the ocean pool at Bondi Beach.</figcaption>
+      </figure>
+        </div>
+      </article>
+      <article class="event-entry" aria-labelledby="sjtu-winter-school-2026">
+        <div class="event-summary">
+          <figure>
+            <a href="../events/sjtu-winter-school-2026/?v=bc3c8320398d"><img src="../assets/lab/events/sjtu-winter-school-2026/winter-school-minhang.jpg?v=201b49b59b11" alt="Winter school participants outside the Institute of Natural Sciences on the Minhang Campus of Shanghai Jiao Tong University."></a>
+            <figcaption data-expanded hidden>Students and instructors gather outside the Institute of Natural Sciences on SJTU’s Minhang Campus.</figcaption>
+          </figure>
+          <div>
+            <p class="event-meta"><time datetime="2026-12-11" data-expanded hidden>December 11–15, 2026</time><span>Shanghai, China</span></p>
+            <h3 class="event-title" id="sjtu-winter-school-2026"><a href="../events/sjtu-winter-school-2026/?v=bc3c8320398d">Xiaoke Yang attends SJTU’s winter school</a></h3>
+            <p data-collapsed>At the 16th Computational Neuroscience Winter School, Xiaoke Yang explored how researchers model single neurons and whole-brain networks.</p>
+            <p data-expanded hidden>Xiaoke Yang, a first-year PhD student in our lab, attended the 16th Computational Neuroscience Winter School on the Minhang Campus of Shanghai Jiao Tong University (SJTU). Over five days, eight lectures and two hands-on tutorials covered methods for modeling single neurons, neural circuits and whole-brain networks.</p>
+            <button type="button" class="event-more" aria-expanded="false" aria-controls="sjtu-winter-school-2026-body" hidden>Expand</button>
+          </div>
+        </div>
+        <div class="event-article" id="sjtu-winter-school-2026-body" hidden>
+      <h2>How does the location of dendritic inputs affect firing?</h2>
+      <div class="event-discussion">
+        <div>
+          <p>As a mouse runs laps around a track, some neurons in its hippocampus fire more often at particular locations. The region where a place cell fires most often is called its <em>place field</em>. Panayiota Poirazi used this example to ask how a neuron combines inputs across its dendritic branches.</p>
+          <p>In the simulations Poirazi presented, stable place fields formed more readily when synaptic inputs clustered on one branch than when they were spread across several branches. To understand how a cell responds, it helps to know how many inputs it receives, where they arrive and how its dendrites integrate them.</p>
+        </div>
+        <figure>
+          <img src="../assets/lab/events/sjtu-winter-school-2026/poirazi-dendrites.jpg" width="1029" height="772" loading="lazy" alt="Panayiota Poirazi shows a diagram of synaptic clusters and a mouse running on a track.">
+          <figcaption>Panayiota Poirazi explains how synaptic inputs cluster along dendritic branches.</figcaption>
+        </figure>
+      </div>
+      <h2>How does a neural population remember a direction?</h2>
+      <div class="event-discussion event-discussion-reverse">
+        <div>
+          <p>Alfonso Renart used a ring attractor model to show how a network of spiking neurons with balanced excitation and inhibition can remember a direction. In the model, neurons are arranged around a ring by their preferred directions. Individual neurons fired at irregular intervals, yet the peak of population activity stayed in one place on the ring, marking the remembered direction.</p>
+          <p>In a control simulation, the researchers kept the average relationship between connection strength and the difference in preferred directions. When they removed the variation around that average, the network could no longer hold the activity peak in place.</p>
+        </div>
+        <figure>
+          <img src="../assets/lab/events/sjtu-winter-school-2026/renart-networks.jpg" width="1267" height="950" loading="lazy" alt="Alfonso Renart presents diagrams of neural activity and tuning curves in a recurrent network.">
+          <figcaption>Alfonso Renart shows how a few variables can describe the computations of a large population of neurons.</figcaption>
+        </figure>
+      </div>
+      <h2>From brain connectivity to large-scale brain models</h2>
+      <div class="event-pair event-models">
+        <div>
+          <figure>
+            <img src="../assets/lab/events/sjtu-winter-school-2026/pang-brain-dynamics.jpg" width="1124" height="610" loading="lazy" alt="A lecture slide compares functional networks, traveling waves and transitions between brain states.">
+            <figcaption>James Pang presents recurring patterns of large-scale brain dynamics.</figcaption>
+          </figure>
+          <p>James Pang compared two classes of whole-brain models. <em>Neural field models</em> describe activity as a continuous field shaped by the geometry of the cortical surface. <em>Neural mass models</em> represent brain regions as distinct populations of neurons and use anatomical connections to describe how these populations interact.</p>
+        </div>
+        <div>
+          <figure>
+            <img src="../assets/lab/events/sjtu-winter-school-2026/zhou-fmri-decoding.jpg" width="1525" height="1144" loading="lazy" alt="Juan Helen Zhou compares fMRI decoding methods and the training data each needs from a new participant.">
+            <figcaption>Juan Helen Zhou discusses brain decoding with functional magnetic resonance imaging (fMRI).</figcaption>
+          </figure>
+          <p>Juan Helen Zhou showed how researchers combine structural and functional neuroimaging to study the relationship between brain network features and changes in cognition. She also asked whether multimodal brain foundation models can transfer what they learn from one cohort to another. Testing on an independent cohort reveals how well a model generalizes to new participants.</p>
+        </div>
+      </div>
+      <p>In the closing lecture, Xiao-Jing Wang proposed using the brain’s wiring diagram, or <em>connectome</em>, to guide the design and training of recurrent neural networks (RNNs). The challenge is to build a network whose connections reflect brain anatomy and then test how well that same network performs across a range of cognitive tasks.</p>
+      <div class="event-pair event-closing">
+        <figure>
+          <img src="../assets/lab/events/sjtu-winter-school-2026/wang-brain-models.jpg" width="1267" height="950" loading="lazy" alt="Xiao-Jing Wang presents a diagram linking local circuits to a map of connections between brain areas.">
+          <figcaption>Xiao-Jing Wang discusses how to connect local neural circuits in a large-scale brain model.</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/lab/events/sjtu-winter-school-2026/winter-school-certificates.jpg" width="1267" height="845" loading="lazy" alt="Students hold up their certificates at the front of the lecture hall.">
+          <figcaption>Students pose with their certificates on the final day of the winter school.</figcaption>
+        </figure>
+      </div>
+        </div>
+      </article>
     </section>
   </main>
   <footer class="lab-footer">

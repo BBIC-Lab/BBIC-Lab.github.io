@@ -61,8 +61,9 @@ the source page's hidden category and first/last-author controls are not display
 
 The bibliography is limited to 2021 onward. `site-data/publications-sources.json`
 records source coverage and date/version differences; individual records carry
-their verification URLs. Additions use DBLP records with the correct Yu Qi ORCID
-(0000-0002-9789-8907), confirmed collaborators, and publisher or PubMed metadata.
+their verification URLs. Sources include [Yu Qi's ORCID](https://orcid.org/0000-0002-9789-8907),
+DBLP, OpenAlex, publisher metadata and conference programs. Check affiliations and
+coauthors before importing records because different authors share this name.
 The original 28 thumbnail paths are retained as data, while the lab's publication
 page uses Yale's text layout. Complete Google Scholar coverage was not verified
 because the profile could not be accessed. The protected personal site's

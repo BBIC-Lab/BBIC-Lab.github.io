@@ -20,35 +20,70 @@
   },
   "news": [
     {
+      "date": "Dec 2026",
+      "text_zh": "Yao Jia, Xianhan Tan, Xiaoke Yang, Binli Luo, Yueming Wang, and Yu Qi的论文《MOST-OPSD: Dual-Level Speech-Prior Distillation for High-Performance Language BCIs》获 **ICLR 2027** 接收。",
+      "text": "Our paper “MOST-OPSD: Dual-Level Speech-Prior Distillation for High-Performance Language BCIs” by Yao Jia, Xianhan Tan, Xiaoke Yang, Binli Luo, Yueming Wang, and Yu Qi was accepted at **ICLR 2027**!",
+      "link": "https://openreview.net/forum?id=8OuDiCC4lw",
+      "link_label": "OpenReview"
+    },
+    {
       "date": "Nov 2026",
+      "link_label_zh": "浙大公告",
+      "text_zh": "祁玉研究员的项目“手写运动的神经编码机制与汉字手写脑机接口系统”入选**浙江大学 2025 年度青年学者十大学术进展**。",
       "text": "Yu Qi’s project, “Neural Encoding Mechanisms of Handwriting and a Brain–Computer Interface System for Chinese Character Handwriting,” was selected as one of **Zhejiang University’s 2025 Top 10 Academic Advances by Young Scholars**.",
       "link": "http://ac.zju.edu.cn/2026/1110/c16467a3225261/page.htm",
       "link_label": "ZJU announcement"
     },
     {
       "date": "Nov 2026",
-      "text": "Our paper “Content-related motor cortical representation during attempted handwriting” by Xinzhu Xiong，Xiaodi Wu，Xiaomeng Yang，Yueming Wang，Yu Qi was accepted at **Cell reports**! Congratulations to all the authors!"
+      "text_zh": "Xinzhu Xiong, Xiaodi Wu, Xiaomeng Yang, Yueming Wang, and Yu Qi的论文《Content-related motor cortical representation during attempted handwriting》已在 **Cell Reports** 在线发表。",
+      "text": "Our paper “Content-related motor cortical representation during attempted handwriting” by Xinzhu Xiong, Xiaodi Wu, Xiaomeng Yang, Yueming Wang, and Yu Qi was published online in **Cell Reports**.",
+      "link": "https://doi.org/10.1016/j.celrep.2026.118324",
+      "link_label": "Cell Reports"
     },
     {
       "date": "Nov 2026",
-      "text": "Our paper “Brain-writing-BERT for generalizable handwriting brain-computer interface” by Xiaomeng Yang, Jie Qin, Xinzhu Xiong, Junming Zhu, Jianmin Zhang, Yueming Wang, Yu Qi was published in **Communications Biology**! Congratulations to all the authors!",
+      "text_zh": "Xiaomeng Yang, Jie Qin, Xinzhu Xiong, Junming Zhu, Jianmin Zhang, Yueming Wang, and Yu Qi的论文《Brain-writing-BERT for generalizable handwriting brain-computer interface》发表于 **Communications Biology**。",
+      "text": "Our paper “Brain-writing-BERT for generalizable handwriting brain-computer interface” by Xiaomeng Yang, Jie Qin, Xinzhu Xiong, Junming Zhu, Jianmin Zhang, Yueming Wang, and Yu Qi was published in **Communications Biology**!",
       "link": "https://www.nature.com/articles/s42003-026-11194-9_reference.pdf",
       "link_label": "Communications Biology"
     },
     {
       "date": "Nov 2026",
-      "text": "Our paper “Learning Neural State Transitions with a Graph-Augmented State-Space Model for High-Performance Neural Decoding” by Jie Yu, Lei Wang, Xiaomeng Yang, Xinzhu Xiong, Yueming Wang and Yu Qi was published in **Neurocomputing**! Congratulations to all the authors!",
+      "text_zh": "Jie Yu, Lei Wang, Xiaomeng Yang, Xinzhu Xiong, Yueming Wang, and Yu Qi的论文《Learning Neural State Transitions with a Graph-Augmented State-Space Model for High-Performance Neural Decoding》发表于 **Neurocomputing**。",
+      "text": "Our paper “Learning Neural State Transitions with a Graph-Augmented State-Space Model for High-Performance Neural Decoding” by Jie Yu, Lei Wang, Xiaomeng Yang, Xinzhu Xiong, Yueming Wang, and Yu Qi was published in **Neurocomputing**!",
       "link": "https://www.sciencedirect.com/science/article/abs/pii/S0925231226029243",
       "link_label": "Neurocomputing"
     },
     {
       "date": "Oct 2026",
-      "text": "Our paper “Improving Neural Decoding Performance for Language BCIs by Explicitly Modeling Context-Induced Noise” by Yao Jia, Xianhan Tan, Binli Luo, Yueming Wang, and Yu Qi was accepted at **NeurIPS 2026**! Congratulations to all the authors!",
+      "text_zh": "Yao Jia, Xianhan Tan, Binli Luo, Yueming Wang, and Yu Qi的论文《Improving Neural Decoding Performance for Language BCIs by Explicitly Modeling Context-Induced Noise》获 **NeurIPS 2026** 接收。",
+      "text": "Our paper “Improving Neural Decoding Performance for Language BCIs by Explicitly Modeling Context-Induced Noise” by Yao Jia, Xianhan Tan, Binli Luo, Yueming Wang, and Yu Qi was accepted at **NeurIPS 2026**!",
       "link": "https://neurips.cc/virtual/2026/loc/sydney/poster/148927",
       "link_label": "NeurIPS"
     }
   ],
   "paper_sharing": [
+    {
+      "year": 2026,
+      "date": "Dec 18",
+      "presenter": "Lei Wang",
+      "title": "Accurate predictions on small data with a tabular foundation model",
+      "slides": "assets/lab/paper-sharing/tabpfn-wang-lei.pptx",
+      "slides_format": "PPTX",
+      "slides_preview": "assets/lab/paper-sharing/tabpfn-wang-lei.pdf",
+      "paper_url": "https://doi.org/10.1038/s41586-024-08328-6"
+    },
+    {
+      "year": 2026,
+      "date": "Nov 27",
+      "presenter": "Zhengyi Wang",
+      "title": "BFM-Zero: A Promptable Behavioral Foundation Model for Humanoid Control Using Unsupervised Reinforcement Learning",
+      "slides": "assets/lab/paper-sharing/bfm-zero-wang-zhengyi.pptx",
+      "slides_format": "PPTX",
+      "slides_preview": "assets/lab/paper-sharing/bfm-zero-wang-zhengyi.pdf",
+      "paper_url": "https://arxiv.org/abs/2511.04131"
+    },
       {
       "year": 2026,
       "date": "Nov 13",
