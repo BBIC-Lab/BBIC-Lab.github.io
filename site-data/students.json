@@ -1,6 +1,7 @@
 [
   {
     "name": "Xinzhu Xiong",
+    "name_zh": "熊心竹",
     "role": "Ph.D. Student",
     "photo": "assets/lab/students/xinzhu-xiong.jpg",
      "interests": [
@@ -11,6 +12,7 @@
   },
   {
     "name": "Xiaomeng Yang",
+    "name_zh": "杨晓萌",
     "role": "Ph.D. Student",
     "photo": "assets/lab/students/xiaomeng-yang.jpg",
      "interests": [
@@ -21,6 +23,7 @@
   },
   {
     "name": "Yao Jia",
+    "name_zh": "贾垚",
     "role": "Ph.D. Student",
     "photo": "assets/lab/students/yao-jia.jpg",
     "github": "https://github.com/Jurio0304",
@@ -33,6 +36,7 @@
   },
   {
     "name": "Lei Wang",
+    "name_zh": "王磊",
     "role": "Ph.D. Student",
     "photo": "assets/lab/students/lei-wang.jpg",
     "github": "https://github.com/wanglei3407",
@@ -43,6 +47,7 @@
   },
   {
     "name": "Jiajun Chen",
+    "name_zh": "陈嘉浚",
     "role": "Ph.D. Student",
     "photo": "assets/lab/students/jiajun-chen.jpg",
     "email": "jiajunchen@zju.edu.cn",
@@ -54,11 +59,13 @@
   },
   {
     "name": "Yuan Wang",
+    "name_zh": "王源",
     "role": "Ph.D. Student",
     "github": "https://github.com/Smullwy"
   },
   {
     "name": "Jie Yu",
+    "name_zh": "余杰",
     "role": "Ph.D. Student",
     "photo": "assets/lab/students/jie-yu.jpg",
     "github": "https://github.com/zeusyu0927",
@@ -69,6 +76,7 @@
   },
   {
     "name": "Zhengyi Wang",
+    "name_zh": "汪正毅",
     "photo": "assets/lab/students/zhengyi-wang.jpg",
     "role": "Ph.D. Student",
     "interests": [
@@ -79,6 +87,7 @@
   },
   {
     "name": "Yunpeng Shang",
+    "name_zh": "尚运鹏",
     "role": "M.S. Student",
     "photo": "assets/lab/students/yunpeng-shang.jpg",
     "interests": [
@@ -88,6 +97,7 @@
   },
   {
     "name": "Xiaoke Yang",
+    "name_zh": "杨小可",
     "role": "Ph.D. Student",
     "photo": "assets/lab/students/xiaoke-yang.jpg",
     "github": "https://github.com/Ybekk",
@@ -102,6 +112,7 @@
   },
   {
     "name": "Yizhi Geng",
+    "name_zh": "耿易之",
     "photo": "assets/lab/students/yizhi-geng.jpg",
     "role": "Ph.D. Student"
   }

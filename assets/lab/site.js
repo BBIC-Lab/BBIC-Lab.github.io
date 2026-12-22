@@ -1,6 +1,23 @@
 /* Small enhancements for static lab pages. The personal homepage uses its own script. */
 "use strict";
 
+// Browsers show a directory listing instead of its index page in file previews.
+if (location.protocol === "file:") {
+  for (const link of document.querySelectorAll("a[href]")) {
+    if (link.protocol === "file:" && link.pathname.endsWith("/")) {
+      link.pathname += "index.html";
+    }
+  }
+}
+
+const chinese = document.documentElement.lang === "zh-CN";
+const languageSwitch = document.querySelector(".language-switch");
+if (languageSwitch) {
+  const syncAnchor = () => { languageSwitch.hash = location.hash; };
+  syncAnchor();
+  window.addEventListener("hashchange", syncAnchor);
+}
+
 const toggle = document.querySelector("[data-nav-toggle]");
 const navigation = document.getElementById("lab-navigation");
 
@@ -34,7 +51,7 @@ for (const button of document.querySelectorAll(".event-more")) {
     for (const item of summary.querySelectorAll("[data-collapsed]")) item.hidden = expanded;
     for (const item of summary.querySelectorAll("[data-expanded]")) item.hidden = !expanded;
     button.setAttribute("aria-expanded", String(expanded));
-    button.textContent = expanded ? "Collapse" : "Expand";
+    button.textContent = expanded ? (chinese ? "收起" : "Collapse") : (chinese ? "展开" : "Expand");
   });
 }
 
@@ -63,7 +80,7 @@ if (filters) {
       section.hidden = visible === 0;
       count += visible;
     }
-    status.textContent = `${count} publication${count === 1 ? "" : "s"}`;
+    status.textContent = chinese ? `共 ${count} 篇论文` : `${count} publication${count === 1 ? "" : "s"}`;
     empty.hidden = count !== 0;
   };
 

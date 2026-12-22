@@ -31,6 +31,25 @@
 .lab-site .navbar-brand .lab-logo { display: block; flex: none; width: auto; height: 40px; margin: 0; border-radius: 0; object-fit: contain; }
 .lab-site .navbar-nav > li > a { font-size: 16px; }
 .lab-site .navbar-nav > .active > a { color: #333; font-weight: 600; }
+.lab-site .language-switch {
+  float: right;
+  display: flex;
+  align-items: center;
+  min-height: 50px;
+  margin-left: 18px;
+  padding: 0 5px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.lab-site .language-switch::before {
+  content: "";
+  height: 18px;
+  border-left: 1px solid #ccc;
+  margin-right: 18px;
+}
+html:lang(zh) .lab-site { line-height: 1.7; }
+html:lang(zh) .lab-site h1, html:lang(zh) .lab-site h2, html:lang(zh) .lab-site h3 { line-height: 1.4; }
+html:lang(zh) .lab-site .news-entry dt { flex-basis: 40px; }
 .lab-site .skip-link {
   position: fixed;
   top: -100px;
@@ -225,6 +244,15 @@
 .lab-site .opportunities-page h2 { margin-top: 30px; }
 
 .lab-site .publication-page { padding: 0 20px; }
+.lab-site .publication-page .publication-venue-chapter,
+.lab-site .publication-page .publication-type-label-chapter {
+  background: #e0f2f1;
+  color: #00695c;
+}
+.lab-site .publication-page .scholar-profile { display: inline-block; margin-top: 11px; }
+@media (min-width: 768px) {
+  .lab-site .publication-page .scholar-profile { float: right; }
+}
 .lab-site .publication-year { scroll-margin-top: 80px; }
 .lab-site .publication-list { list-style: none; padding: 0; }
 .lab-site .empty-results { padding: 25px 0; }
@@ -249,8 +277,17 @@
 @media (min-width: 768px) and (max-width: 1199px) {
   .lab-site .navbar-nav > li > a { padding-left: 8px; padding-right: 8px; }
 }
+@media (min-width: 768px) and (max-width: 879px), (min-width: 960px) and (max-width: 1099px) {
+  .lab-site .navbar-nav > li > a { padding-inline: 6px; font-size: 15px; }
+  .lab-site .navbar-brand { font-size: 20px; gap: 6px; }
+  .lab-site .navbar-brand .lab-logo { height: 32px; }
+  .lab-site .language-switch { margin-left: 16px; }
+  .lab-site .language-switch::before { margin-right: 12px; }
+}
 
 @media (max-width: 767px) {
+  .lab-site .language-switch { position: absolute; right: 72px; margin: 0; padding-inline: 8px; }
+  .lab-site .language-switch::before { display: none; }
   .lab-site .events-page, .lab-site .event-article { margin: 0 auto; padding: 0 5px; }
   .lab-site .event-discussion, .lab-site .event-pair {
     grid-template-columns: 1fr;
@@ -270,6 +307,7 @@
   .lab-site .home-photo { float: none; width: 100%; max-width: none; margin: 0 0 22px; }
   .lab-site .home-heading { gap: 14px; }
   .lab-site .home-heading-logo { width: 80px; }
+  .lab-site .home-heading .lab-abbreviation { display: none; }
   .lab-site .home-heading h1 { font-size: 28px; }
   .lab-site .home-intro .welcome-title { margin-top: 0; }
   .lab-site .news-block { margin: 0 5px 50px; }
@@ -294,10 +332,18 @@
   .lab-site .event-meta time:not([hidden]) + span::before { left: -9px; }
   .lab-site .navbar-brand { gap: 8px; font-size: 20px; }
   .lab-site .navbar-brand .lab-logo { height: 32px; }
+  html:lang(zh) .lab-site .home-heading h1 { font-size: min(24px, 6.1vw); }
   .lab-site .faculty-profile { display: block; }
   .lab-site .faculty-photo { display: block; width: 140px; margin-bottom: 20px; }
   .lab-site .sharing-entry { display: block; }
   .lab-site .sharing-entry dt { margin-bottom: 6px; }
+}
+
+@media (max-width: 360px) {
+  .lab-site .navbar-brand { gap: 5px; font-size: 17px; padding-right: 0; }
+  .lab-site .navbar-brand .lab-logo { height: 25px; }
+  .lab-site .language-switch { right: 64px; }
+  html:lang(zh) .lab-site .home-heading-logo { width: 62px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

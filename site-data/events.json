@@ -10,7 +10,17 @@
     "intro": "The project brings together researchers from Zhejiang University and Central South University to turn brain signals into text as a person attempts to speak or write by hand.",
     "cover": "assets/lab/events/neurips-2026/poster-s2013.jpg",
     "cover_alt": "Yao Jia next to the language BCI poster at board S2013 in Sydney.",
-    "caption": "Yao Jia at poster S2013 during the evening session at the International Convention Centre Sydney."
+    "caption": "Yao Jia at poster S2013 during the evening session at the International Convention Centre Sydney.",
+    "zh": {
+      "title": "贾垚在 NeurIPS 2026 展示语言脑机接口研究",
+      "dates": "2026 年 12 月 6 日至 12 日",
+      "location": "澳大利亚 · 悉尼",
+      "teaser": "在第 40 届神经信息处理系统大会上，贾垚介绍了实验室在语言脑机接口方面的研究进展。",
+      "summary": "12 月 10 日，贾垚在第 40 届神经信息处理系统大会上展示了实验室的语言脑机接口研究。",
+      "intro": "浙江大学和中南大学的研究人员合作，尝试在人们想要说话或手写时，将大脑信号解码为文字。",
+      "cover_alt": "贾垚站在悉尼会场的 S2013 号海报旁。",
+      "caption": "悉尼国际会议中心晚间海报展示环节，贾垚在 S2013 号展位介绍研究。"
+    }
   },
   {
     "slug": "sjtu-winter-school-2026",
@@ -24,6 +34,17 @@
     "intro": "Over five days, eight lectures and two hands-on tutorials covered methods for modeling single neurons, neural circuits and whole-brain networks.",
     "cover": "assets/lab/events/sjtu-winter-school-2026/winter-school-minhang.jpg",
     "cover_alt": "Winter school participants outside the Institute of Natural Sciences on the Minhang Campus of Shanghai Jiao Tong University.",
-    "caption": "Students and instructors gather outside the Institute of Natural Sciences on SJTU’s Minhang Campus."
+    "caption": "Students and instructors gather outside the Institute of Natural Sciences on SJTU’s Minhang Campus.",
+    "zh": {
+      "title": "杨小可参加上海交通大学第十六届计算神经科学冬季学校",
+      "list_title": "杨小可参加上海交通大学计算神经科学冬季学校",
+      "dates": "2026 年 12 月 11 日至 15 日",
+      "location": "中国 · 上海",
+      "teaser": "在第十六届计算神经科学冬季学校，杨小可学习了从单个神经元到全脑网络的多种建模方法。",
+      "summary": "实验室博士一年级学生杨小可在上海交通大学闵行校区参加了第十六届计算神经科学冬季学校。",
+      "intro": "五天里，八场讲座和两次上机实践介绍了如何为单个神经元、神经回路和全脑网络建模。",
+      "cover_alt": "冬季学校师生在上海交通大学闵行校区自然科学研究院门前合影。",
+      "caption": "冬季学校师生在上海交通大学自然科学研究院门前合影。"
+    }
   }
 ]
