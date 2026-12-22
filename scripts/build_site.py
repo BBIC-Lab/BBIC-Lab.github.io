@@ -64,8 +64,8 @@ def page(title, route, content, description, zh):
     prefix = "../" * (len(Path(route).parts) + int(zh)) or "./"
     lang, alternate = ("zh-CN", "en") if zh else ("en", "zh-CN")
     switch_url = page_url(route, prefix if zh else prefix + "zh/")
-    switch_label = "English" if zh else "zn"
-    switch_name = "English" if zh else "zn（切换到中文）"
+    switch_label = "en" if zh else "zh"
+    switch_name = "en (Switch to English)" if zh else "zh（切换到中文）"
     address = ('中国杭州 · <a href="https://www.zju.edu.cn/">浙江大学</a>玉泉校区' if zh else
                'Address: Yuquan Campus, <a href="https://www.zju.edu.cn/english/">Zhejiang University</a> | Hangzhou, China')
     page_styles = ''
