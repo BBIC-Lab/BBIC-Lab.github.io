@@ -64,7 +64,8 @@ def page(title, route, content, description, zh):
     prefix = "../" * (len(Path(route).parts) + int(zh)) or "./"
     lang, alternate = ("zh-CN", "en") if zh else ("en", "zh-CN")
     switch_url = page_url(route, prefix if zh else prefix + "zh/")
-    switch_label = "English" if zh else "中文"
+    switch_label = "English" if zh else "zn"
+    switch_name = "English" if zh else "zn（切换到中文）"
     address = ('中国杭州 · <a href="https://www.zju.edu.cn/">浙江大学</a>玉泉校区' if zh else
                'Address: Yuquan Campus, <a href="https://www.zju.edu.cn/english/">Zhejiang University</a> | Hangzhou, China')
     page_styles = ''
@@ -104,7 +105,7 @@ def page(title, route, content, description, zh):
   <header>
     <nav class="navbar navbar-default navbar-fixed-top" aria-label="{'主导航' if zh else 'Main navigation'}">
       <div class="container-fluid">
-        <a class="language-switch" href="{switch_url}" hreflang="{alternate}" lang="{alternate}">{switch_label}</a>
+        <a class="language-switch" href="{switch_url}" hreflang="{alternate}" lang="{alternate}" aria-label="{switch_name}" title="{switch_name}">{switch_label}</a>
         <div class="navbar-header">
           <button class="navbar-toggle collapsed" type="button" aria-controls="lab-navigation" aria-expanded="false" aria-label="{'切换导航菜单' if zh else 'Toggle navigation'}" data-nav-toggle>
             <span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
