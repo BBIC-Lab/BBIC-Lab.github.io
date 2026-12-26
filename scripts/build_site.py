@@ -421,7 +421,7 @@ def event_body(event, prefix, zh):
     return body.rstrip().replace('../../assets/', f'{prefix}assets/')
 
 
-def event_media(event, prefix, zh, url=None):
+def event_article_media(event, prefix, zh):
     cover = asset_url(event["cover"], prefix)
     if event.get("video"):
         video = asset_url(event["video"], prefix)
@@ -429,8 +429,7 @@ def event_media(event, prefix, zh, url=None):
           <source src="{video}" type="video/mp4">
           <a href="{video}">{"下载视频" if zh else "Download the video"}</a>
         </video>'''
-    image = f'<img src="{cover}" alt="{e(event["cover_alt"])}">'
-    return f'<a href="{url}">{image}</a>' if url else image
+    return f'<img src="{cover}" alt="{e(event["cover_alt"])}">'
 
 
 def events(event_list, zh):
@@ -449,7 +448,7 @@ def events(event_list, zh):
         entries.append(f'''      <article class="event-entry" aria-labelledby="{slug}">
         <div class="event-summary">
           <figure>
-            {event_media(event, base, zh, url)}
+            <a href="{url}"><img src="{asset_url(event['cover'], base)}" alt="{e(event['cover_alt'])}"></a>
             <figcaption data-expanded hidden>{e(event['caption'])}</figcaption>
           </figure>
           <div>
@@ -481,7 +480,7 @@ def event_article(event, zh):
       </header>
       <p>{e(event['summary'])} {e(event['intro'])}</p>
       <figure>
-        {event_media(event, base, zh)}
+        {event_article_media(event, base, zh)}
         <figcaption>{e(event['caption'])}</figcaption>
       </figure>
 {event_body(event, base, zh)}
