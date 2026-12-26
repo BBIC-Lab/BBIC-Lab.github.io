@@ -141,13 +141,14 @@ html:lang(zh) .lab-site .news-entry dt { flex-basis: 40px; }
 }
 .lab-site .event-entry + .event-entry { border-top: 1px solid #d9e0e8; }
 .lab-site .event-summary p { margin-bottom: 10px; }
-.lab-site .event-summary img, .lab-site .event-article img {
+.lab-site .event-summary :is(img, video), .lab-site .event-article :is(img, video) {
   display: block;
   width: 100%;
   height: auto;
   margin: 0;
   border-radius: 5px;
 }
+.lab-site .event-summary video, .lab-site .event-article video { aspect-ratio: 16 / 9; background: #111; }
 .lab-site .event-meta {
   display: flex;
   flex-wrap: wrap;

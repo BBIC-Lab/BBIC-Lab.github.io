@@ -1,5 +1,29 @@
 [
   {
+    "slug": "science-talk-2026",
+    "title": "Yu Qi’s stand-up science talk “Handwriting Isn’t So Simple”",
+    "start_date": "2026-12-25",
+    "dates": "December 25, 2026",
+    "location": "Qiushi Lecture Hall · Zijingang Campus, Zhejiang University",
+    "teaser": "When you write the Chinese character 口, the pen moves down on both sides. Does the brain respond the same way? At the awards ceremony, Yu Qi used 口 to tell the story of a brain–computer interface for writing Chinese characters.",
+    "summary": "On the evening of December 25, Zhejiang University held an awards ceremony at Qiushi Lecture Hall on its Zijingang Campus to celebrate the 2025 Top 10 Academic Advances and Top 10 Academic Advances by Young Scholars. Researcher Yu Qi performed “Handwriting Isn’t So Simple,” a stand-up comedy routine about science.",
+    "intro": "The project she led, “Neural Encoding Mechanisms of Handwriting and a Brain–Computer Interface System for Writing Chinese Characters,” was named one of Zhejiang University’s 2025 Top 10 Academic Advances by Young Scholars. Qi also received the Best Appreciation Award.",
+    "cover": "assets/lab/events/science-talk-2026/handwriting.jpg",
+    "video": "assets/lab/events/science-talk-2026/handwriting.mp4",
+    "cover_alt": "Yu Qi on stage at Qiushi Lecture Hall with the title slide of “Handwriting Isn’t So Simple” behind her.",
+    "caption": "“Handwriting Isn’t So Simple” · 8 min 8 sec",
+    "zh": {
+      "title": "祁玉科学脱口秀《书写，没那么简单》",
+      "dates": "2026 年 12 月 25 日",
+      "location": "浙江大学紫金港校区 · 求是大讲堂",
+      "teaser": "写一个“口”字，左右两边都是向下运笔，大脑的反应也一样吗？祁玉在颁奖典礼上用这个字讲起了汉字书写脑机接口的故事。",
+      "summary": "12 月 25 日晚，浙江大学 2025 年度十大学术进展、青年学者十大学术进展颁奖典礼在紫金港校区求是大讲堂举行。祁玉研究员在现场带来科学脱口秀《书写，没那么简单》。",
+      "intro": "她主持的项目“书写的神经编码机制及汉字书写脑机接口系统”入选浙江大学 2025 年度青年学者十大学术进展。祁玉还获得了本次评选的“最佳鉴赏奖”。",
+      "cover_alt": "祁玉站在求是大讲堂的舞台上，身后是《书写，没那么简单》的标题页。",
+      "caption": "《书写，没那么简单》 · 8 分 8 秒"
+    }
+  },
+  {
     "slug": "neurips-2026",
     "title": "Yao Jia presents at NeurIPS 2026",
     "start_date": "2026-12-06",
