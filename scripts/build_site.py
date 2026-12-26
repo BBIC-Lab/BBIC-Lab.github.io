@@ -415,10 +415,18 @@ def event_meta(event, *, collapsible=False):
     return f'<p class="event-meta">{full}<span>{e(event["location"])}</span></p>'
 
 
-def event_body(event, prefix, zh):
+def event_body(event, prefix, zh, *, detail=False):
     suffix = ".zh.html" if zh else ".html"
     body = (ROOT / "site-data/events" / f"{event['slug']}{suffix}").read_text(encoding="utf-8")
-    return body.rstrip().replace('../../assets/', f'{prefix}assets/')
+    body = body.rstrip().replace('../../assets/', f'{prefix}assets/')
+    # Photo events keep their cover in the summary when expanded.
+    if not detail and not event.get("video"):
+        return body
+    return f'''      <figure>
+        {event_article_media(event, prefix, zh)}
+        <figcaption>{e(event['caption'])}</figcaption>
+      </figure>
+{body}'''
 
 
 def event_article_media(event, prefix, zh):
@@ -445,11 +453,12 @@ def events(event_list, zh):
             previous_month = month
         url = page_url("events/" + event["slug"], "../")
         slug = e(event["slug"])
+        cover_attrs = " data-collapsed" if event.get("video") else ""
+        caption = "" if event.get("video") else f'\n            <figcaption data-expanded hidden>{e(event["caption"])}</figcaption>'
         entries.append(f'''      <article class="event-entry" aria-labelledby="{slug}">
         <div class="event-summary">
-          <figure>
-            <a href="{url}"><img src="{asset_url(event['cover'], base)}" alt="{e(event['cover_alt'])}"></a>
-            <figcaption data-expanded hidden>{e(event['caption'])}</figcaption>
+          <figure{cover_attrs}>
+            <a href="{url}"><img src="{asset_url(event['cover'], base)}" alt="{e(event['cover_alt'])}"></a>{caption}
           </figure>
           <div>
             {event_meta(event, collapsible=True)}
@@ -479,11 +488,7 @@ def event_article(event, zh):
         {event_meta(event)}
       </header>
       <p>{e(event['summary'])} {e(event['intro'])}</p>
-      <figure>
-        {event_article_media(event, base, zh)}
-        <figcaption>{e(event['caption'])}</figcaption>
-      </figure>
-{event_body(event, base, zh)}
+{event_body(event, base, zh, detail=True)}
     </article>'''
 
 

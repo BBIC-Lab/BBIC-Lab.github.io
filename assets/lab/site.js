@@ -44,6 +44,7 @@ if (toggle && navigation) {
 for (const button of document.querySelectorAll(".event-more")) {
   const summary = button.closest(".event-summary");
   const body = document.getElementById(button.getAttribute("aria-controls"));
+  const video = body.querySelector("video");
   button.hidden = false;
   button.addEventListener("click", () => {
     const expanded = body.hidden;
@@ -52,6 +53,11 @@ for (const button of document.querySelectorAll(".event-more")) {
     for (const item of summary.querySelectorAll("[data-expanded]")) item.hidden = !expanded;
     button.setAttribute("aria-expanded", String(expanded));
     button.textContent = expanded ? (chinese ? "收起" : "Collapse") : (chinese ? "展开" : "Expand");
+    if (video) {
+      if (!expanded) video.pause();
+      const target = expanded ? video : summary;
+      target.scrollIntoView({ block: "nearest" });
+    }
   });
 }
 

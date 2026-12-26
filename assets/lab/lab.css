@@ -130,6 +130,7 @@ html:lang(zh) .lab-site .news-entry dt { flex-basis: 40px; }
 }
 .lab-site .event-month::after { content: ""; flex: 1; border-top: 1px solid #d9e0e8; }
 .lab-site .event-entry { padding: 24px 0; }
+.lab-site .event-entry :is(.event-summary, video) { scroll-margin-block: 70px 16px; }
 .lab-site .event-summary {
   display: grid;
   grid-template-columns: 40% minmax(0, 1fr);
@@ -140,6 +141,11 @@ html:lang(zh) .lab-site .news-entry dt { flex-basis: 40px; }
   overflow-wrap: anywhere;
 }
 .lab-site .event-entry + .event-entry { border-top: 1px solid #d9e0e8; }
+.lab-site .event-summary > figure[hidden] + div {
+  grid-column: 1 / -1;
+  width: min(100%, 700px);
+  justify-self: center;
+}
 .lab-site .event-summary p { margin-bottom: 10px; }
 .lab-site .event-summary img, .lab-site .event-article :is(img, video) {
   display: block;
